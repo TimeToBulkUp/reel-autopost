@@ -10,7 +10,9 @@
   python post.py post 03      承認済みの03を投稿
   python post.py next         承認済みのうち一番番号の小さい1本を投稿
   python post.py mark 01      手動で投稿済みのものを投稿済みにする
-  python post.py refresh      アクセストークンを60日延長
+  python post.py refresh      アクセストークンの残り日数を確認する
+
+統合ログイン（Instagram API with Unified Login）方式に対応しています。
 """
 import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request, zipfile
 from datetime import datetime
@@ -19,6 +21,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 ENV, POSTS = ROOT / ".env", ROOT / "posts.json"
 LABEL = {"draft": "未承認", "approved": "承認済み", "publishing": "要確認", "posted": "投稿済み"}
+TOKEN_HELP = (
+    "トークンを作り直すには、developers.facebook.com でアプリを開き、\n"
+    "  ユースケース → Instagram → API setup with Unified login → Generate access tokens\n"
+    "の「Generate token」を押して、新しい値を .env の IG_ACCESS_TOKEN に貼り替えてください。"
+)
 for s in (sys.stdout, sys.stderr):
     if hasattr(s, "reconfigure"):
         s.reconfigure(encoding="utf-8")
@@ -57,8 +64,8 @@ def save(posts):
 
 
 def api(e, method, path, versioned=True, **params):
-    host = e.get("API_HOST", "https://graph.instagram.com")
-    url = host + ("/" + e.get("API_VERSION", "v25.0") if versioned else "") + path
+    host = e.get("API_HOST", "https://graph.facebook.com")
+    url = host + ("/" + e.get("API_VERSION", "v27.0") if versioned else "") + path
     data = urllib.parse.urlencode(params).encode()
     if method == "GET":
         url, data = url + "?" + data.decode(), None
@@ -78,9 +85,24 @@ def api(e, method, path, versioned=True, **params):
         raise RuntimeError(f"通信に失敗しました: {getattr(x, 'reason', x)}") from None
 
 
-def me(e):
-    r = api(e, "GET", "/me", fields="user_id,username")
-    return r["data"][0] if "data" in r else r
+def ig_account(e, need_username=True):
+    """投稿先のInstagramアカウント（id, username）を1つ選ぶ。"""
+    accounts = api(e, "GET", "/me/assigned_instagram_accounts", fields="id,username").get("data", [])
+    if not accounts:
+        die("このトークンにInstagramアカウントが紐づいていません。\n  "
+            "アプリの Generate access tokens でアカウントを追加し、"
+            "Instagram側で招待を承認してから、トークンを作り直してください。")
+    want = (e.get("IG_USERNAME") or "").lstrip("@")
+    if want:
+        for a in accounts:
+            if a.get("username") == want:
+                return a
+        die(f".env の IG_USERNAME (@{want}) が、このトークンのアカウントにありません。\n  "
+            "使えるのは: " + ", ".join("@" + a.get("username", "?") for a in accounts))
+    if len(accounts) > 1 or need_username:
+        die(".env の IG_USERNAME を設定してください（誤投稿を防ぐためです）。\n  "
+            "使えるのは: " + ", ".join("@" + a.get("username", "?") for a in accounts))
+    return accounts[0]
 
 
 def media_url(e, rel, kind):
@@ -99,6 +121,18 @@ def media_url(e, rel, kind):
     return url
 
 
+def create_container(e, uid, p, video, cover):
+    """動画の受け取り口を作る。この時点ではまだ公開されない。"""
+    base = dict(media_type="REELS", video_url=video, caption=p["caption"])
+    try:
+        return api(e, "POST", f"/{uid}/media", cover_url=cover, share_to_feed="true", **base)["id"]
+    except RuntimeError as x:
+        if not any(k in str(x) for k in ("cover_url", "share_to_feed", "param")):
+            raise
+        print("  （サムネイル指定が使えないため、指定なしで送り直します）")
+        return api(e, "POST", f"/{uid}/media", **base)["id"]
+
+
 def publish(posts, p):
     if p["status"] == "publishing":
         die(f"{p['id']} は前回の投稿が途中で終わっています。Instagramを開いて、"
@@ -109,21 +143,22 @@ def publish(posts, p):
         die("投稿文が2200文字を超えています。")
     e = env()
     video, cover = media_url(e, p["video"], "video/"), media_url(e, p["cover"], "image/jpeg")
-    acc = me(e)
-    if e.get("IG_USERNAME") and e["IG_USERNAME"].lstrip("@") != acc["username"]:
-        die(f"トークンのアカウント(@{acc['username']})が .env の IG_USERNAME と違います。")
-    uid = acc["user_id"]
+    acc = ig_account(e)
+    uid = acc["id"]
     print(f"@{acc['username']} に {p['id']} {p['word']} を送信中…")
-    cid = api(e, "POST", f"/{uid}/media", media_type="REELS", video_url=video, cover_url=cover,
-              caption=p["caption"], share_to_feed="true")["id"]
+    cid = create_container(e, uid, p, video, cover)
     wait = float(e.get("POLL_SECONDS", 15))
     for _ in range(40):
         time.sleep(wait)
-        st = api(e, "GET", f"/{cid}", fields="status_code,status")
+        st = api(e, "GET", f"/{cid}", fields="status_code")
         if st.get("status_code") == "FINISHED":
             break
         if st.get("status_code") in ("ERROR", "EXPIRED"):
-            die(f"動画の処理に失敗しました: {st.get('status')}（まだ投稿されていません）")
+            try:
+                detail = api(e, "GET", f"/{cid}", fields="status").get("status", "")
+            except RuntimeError:
+                detail = st.get("status_code")
+            die(f"動画の処理に失敗しました: {detail}（まだ投稿されていません）")
     else:
         die("動画の処理が終わりませんでした（まだ投稿されていません）。時間をおいて再実行してください。")
     # 二重投稿を防ぐため、公開命令の前に印を残す
@@ -197,18 +232,27 @@ def main():
     cmd, args = (sys.argv[1] if len(sys.argv) > 1 else "help"), sys.argv[2:]
     if cmd == "refresh":
         e = env()
-        r = api(e, "GET", "/refresh_access_token", versioned=False,
-                grant_type="ig_refresh_token", access_token=e["IG_ACCESS_TOKEN"])
-        lines = ["IG_ACCESS_TOKEN=" + r["access_token"] if x.split("=", 1)[0].strip() == "IG_ACCESS_TOKEN" else x
-                 for x in ENV.read_text(encoding="utf-8-sig").splitlines()]
-        save_atomic(ENV, "\n".join(lines) + "\n")
-        return print(f"トークンを延長しました（あと約{int(r['expires_in']) // 86400}日）")
+        try:
+            d = api(e, "GET", "/debug_token", versioned=False, input_token=e["IG_ACCESS_TOKEN"])["data"]
+        except RuntimeError as x:
+            return print(f"有効期限を確認できませんでした（{x}）\n{TOKEN_HELP}")
+        exp = int(d.get("expires_at") or 0)
+        if not exp:
+            return print("このトークンに有効期限はありません。\n" + TOKEN_HELP)
+        left = (exp - time.time()) / 86400
+        print(f"トークンの残りは約{int(left)}日です（{datetime.fromtimestamp(exp).strftime('%Y-%m-%d')}まで）")
+        if left < 14:
+            print(TOKEN_HELP)
+        return
     if cmd == "check":
         e = env()
-        acc = me(e)
+        acc = ig_account(e)
         print(f"接続OK: @{acc['username']}")
-        q = api(e, "GET", f"/{acc['user_id']}/content_publishing_limit", fields="quota_usage")
-        print("24時間以内のAPI投稿数:", q["data"][0]["quota_usage"])
+        try:
+            q = api(e, "GET", f"/{acc['id']}/content_publishing_limit", fields="quota_usage")
+            print("24時間以内のAPI投稿数:", q["data"][0].get("quota_usage", q["data"][0]))
+        except (RuntimeError, KeyError, IndexError) as x:
+            print("投稿枠の確認は省略しました:", x)
         p = next((p for p in load() if p["status"] != "posted"), None)
         if not p:
             return print("公開URLの確認: 未投稿の動画がないので省略しました")
