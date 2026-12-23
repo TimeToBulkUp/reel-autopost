@@ -209,7 +209,7 @@ def ig_account(e, need_username=True):
 def media_url(e, rel, kind):
     if not (ROOT / rel).exists():
         die(f"{rel} がありません。")
-    url = e["MEDIA_BASE_URL"].rstrip("/") + "/" + urllib.parse.quote(rel)
+    url = urllib.parse.quote(e["MEDIA_BASE_URL"].rstrip("/"), safe=":/%") + "/" + urllib.parse.quote(rel)
     try:
         with urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=30) as r:
             ctype, size = r.headers.get("Content-Type", ""), int(r.headers.get("Content-Length") or 0)
