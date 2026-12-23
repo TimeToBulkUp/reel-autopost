@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./**/.env)",
+      "Read(./**/.env.local)",
+      "Read(./**/.env.*.local)",
+      "Edit(./**/.env)",
+      "Edit(./**/code.txt)",
+      "Read(./**/code.txt)",
+      "Read(./**/*.pem)",
+      "Read(./**/*.key)",
+      "Read(./**/credentials*.json)",
+      "Read(./**/client_secret*.json)",
+      "Read(./**/token*.json)"
+    ],
+    "ask": [
+      "Bash(*post.py post*)",
+      "Bash(*post.py next*)",
+      "Bash(*post.py approve*)",
+      "PowerShell(*post.py post*)",
+      "PowerShell(*post.py next*)",
+      "PowerShell(*post.py approve*)",
+      "Bash(git push*)",
+      "Bash(gh *)",
+      "Bash(schtasks*)",
+      "Bash(curl *)",
+      "PowerShell(git push*)",
+      "PowerShell(schtasks*)",
+      "PowerShell(Register-ScheduledTask*)",
+      "PowerShell(Set-ScheduledTask*)",
+      "PowerShell(Unregister-ScheduledTask*)",
+      "PowerShell(Invoke-WebRequest*)",
+      "PowerShell(Invoke-RestMethod*)"
+    ]
+  }
+}

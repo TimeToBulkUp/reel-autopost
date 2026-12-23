@@ -1,25 +1,33 @@
 #!/usr/bin/env python3
 """Instagramリール投稿ツール（Python標準機能のみ）
 
-  python post.py add          inboxフォルダのzipを取り込む（未承認で追加）
-  python post.py list         一覧
-  python post.py check        設定・残り投稿枠の確認（投稿はしない）
-  python post.py show 03      投稿内容の確認
-  python post.py approve 03   投稿してよいと印をつける（複数・範囲指定可: 03 05-08）
-  python post.py unapprove 03 印を外す
-  python post.py post 03      承認済みの03を投稿
-  python post.py next         承認済みのうち一番番号の小さい1本を投稿
-  python post.py mark 01      手動で投稿済みのものを投稿済みにする
-  python post.py token        ログイン後のURLからアクセストークンを作る（code.txt を読む）
-  python post.py refresh      アクセストークンの残り日数を確認する
+このファイルは「しくみ」で、英単語・ハングルの両アカウントで共通です。
+投稿データと .env はアカウントごとのフォルダにあります。
+使うときは、まずそのフォルダに入ってから、このファイルを呼びます。
+
+  cd 英単語
+  py ../post.py list
+
+  add          inboxフォルダのzipを取り込む（未承認で追加）
+  list         一覧
+  check        フォルダと投稿先・残り投稿枠の確認（投稿はしない）
+  show 03      投稿内容の確認
+  approve 03   投稿してよいと印をつける（複数・範囲指定可: 03 05-08）
+  unapprove 03 印を外す
+  post 03      承認済みの03を投稿
+  next         承認済みのうち一番番号の小さい1本を投稿
+  mark 01      手動で投稿済みのものを投稿済みにする
+  token        ログイン後のURLからアクセストークンを作る（code.txt を読む）
+  refresh      アクセストークンの残り日数を確認する
 
 統合ログイン（Instagram API with Unified Login）方式に対応しています。
 """
-import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request, zipfile
+import json, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request, zipfile
 from datetime import datetime
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+TOOL = Path(__file__).resolve().parent   # このファイルの場所（しくみ。両アカウント共通）
+ROOT = Path.cwd().resolve()              # 実行したフォルダ（そのアカウントの投稿データ）
 ENV, POSTS, CODE = ROOT / ".env", ROOT / "posts.json", ROOT / "code.txt"
 LABEL = {"draft": "未承認", "approved": "承認済み", "publishing": "要確認", "posted": "投稿済み"}
 TOKEN_HELP = (
@@ -27,7 +35,7 @@ TOKEN_HELP = (
     "  Instagram → API setup with Unified login → 2. アクセストークンを生成する\n"
     "の「アカウントを追加」からトークンを作り直し、.env の IG_ACCESS_TOKEN に貼り替えてください。\n"
     "（この画面が使えない場合は、同じ画面の「ログインURL」を開いて許可し、\n"
-    "  戻ってきたURLを code.txt に貼って python post.py token を実行します）"
+    "  戻ってきたURLをそのアカウントのフォルダの code.txt に貼り、そこで py ../post.py token を実行します）"
 )
 for s in (sys.stdout, sys.stderr):
     if hasattr(s, "reconfigure"):
@@ -38,9 +46,32 @@ def die(msg):
     sys.exit("エラー: " + msg)
 
 
+def need_data_dir():
+    """アカウントのフォルダで実行されているか確かめる。親での誤実行を防ぐ。"""
+    if ROOT == TOOL or not POSTS.exists():
+        folders = sorted(d.name for d in TOOL.iterdir() if d.is_dir() and (d / "posts.json").exists())
+        die("どのアカウントの操作かが決まっていません。\n  "
+            "アカウントのフォルダに入ってから実行してください。例:\n"
+            '    cd "' + str(TOOL / (folders[0] if folders else "英単語")) + '"\n'
+            "    py ../post.py " + (sys.argv[1] if len(sys.argv) > 1 else "list") + "\n  "
+            "使えるフォルダ: " + (", ".join(folders) if folders else "（見つかりません）") + "\n  "
+            f"今いる場所: {ROOT}")
+
+
+def pad(s, n=14):
+    """全角を2文字ぶんとして幅をそろえる（ハングル・日本語の一覧用）。"""
+    w = sum(2 if unicodedata.east_asian_width(c) in "WF" else 1 for c in s)
+    return s + " " * max(1, n - w)
+
+
+def slug_of(p):
+    """ファイル名に使う名前。古いデータには slug が無いので word で代用する。"""
+    return p.get("slug") or p["word"]
+
+
 def env(require=("IG_ACCESS_TOKEN", "MEDIA_BASE_URL")):
     if not ENV.exists():
-        die(".env がありません。.env.example をコピーして作ってください。")
+        die(f"{ROOT.name} に .env がありません。.env.example をコピーして作ってください。")
     d = {}
     for line in ENV.read_text(encoding="utf-8-sig").splitlines():
         if "=" in line and not line.lstrip().startswith("#"):
@@ -48,7 +79,7 @@ def env(require=("IG_ACCESS_TOKEN", "MEDIA_BASE_URL")):
             d[k.strip()] = v.strip().strip("\"'")
     for k in require:
         if not d.get(k):
-            die(f".env の {k} が空です。")
+            die(f"{ROOT.name} の .env の {k} が空です。")
     return d
 
 
@@ -122,7 +153,7 @@ def make_token():
     print(".env の IG_ACCESS_TOKEN を更新しました（値は表示しません）")
     print(f"有効期限: 約{exp // 86400}日後" if exp else "有効期限: このトークンに期限はありません")
     print("code.txt は使い切ったので削除しました。")
-    print("続けて python post.py check を実行してください。")
+    print("続けて py ../post.py check を実行してください。")
 
 
 def load():
@@ -167,10 +198,10 @@ def ig_account(e, need_username=True):
         for a in accounts:
             if a.get("username") == want:
                 return a
-        die(f".env の IG_USERNAME (@{want}) が、このトークンのアカウントにありません。\n  "
+        die(f"{ROOT.name} の .env の IG_USERNAME (@{want}) が、このトークンのアカウントにありません。\n  "
             "使えるのは: " + ", ".join("@" + a.get("username", "?") for a in accounts))
     if len(accounts) > 1 or need_username:
-        die(".env の IG_USERNAME を設定してください（誤投稿を防ぐためです）。\n  "
+        die(f"{ROOT.name} の .env の IG_USERNAME を設定してください（誤投稿を防ぐためです）。\n  "
             "使えるのは: " + ", ".join("@" + a.get("username", "?") for a in accounts))
     return accounts[0]
 
@@ -215,7 +246,7 @@ def publish(posts, p):
     video, cover = media_url(e, p["video"], "video/"), media_url(e, p["cover"], "image/jpeg")
     acc = ig_account(e)
     uid = acc["id"]
-    print(f"@{acc['username']} に {p['id']} {p['word']} を送信中…")
+    print(f"[{ROOT.name}] @{acc['username']} に {p['id']} {p['word']} を送信中…")
     cid = create_container(e, uid, p, video, cover)
     wait = float(e.get("POLL_SECONDS", 15))
     for _ in range(40):
@@ -264,33 +295,40 @@ def add(posts):
     box.mkdir(exist_ok=True)
     zips = sorted(box.glob("*.zip"))
     if not zips:
-        return print("inboxフォルダにzipがありません。")
+        return print(f"{ROOT.name}/inbox フォルダにzipがありません。")
     for z in zips:
         with zipfile.ZipFile(z) as f:
             names = set(f.namelist())
             if "manifest.json" not in names:
                 die(f"{z.name} にmanifest.jsonがありません。リール用のzipか確認してください。")
             items = json.loads(f.read("manifest.json").decode("utf-8"))
-            have, new = {p["word"] for p in posts}, []
+            have, new = {slug_of(p) for p in posts}, []
             num = max((int(p["id"]) for p in posts), default=0)
             for it in items:
-                w = it["word"]
-                if not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", w):
-                    die(f"{z.name}: 使えない名前です: {w!r}")
-                if w in have:
+                w = (it.get("word") or "").strip()
+                g = (it.get("slug") or w).strip()   # ファイル名用。英単語は word と同じでよい
+                if not w:
+                    die(f"{z.name}: word が空の項目があります。")
+                if not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", g):
+                    die(f"{z.name}: ファイル名に使えない名前です: {g!r}\n  "
+                        f"manifest.json の {w} に、半角英数字の slug を入れてください。")
+                if g in have:
                     print(w, "は追加済みなので飛ばします")
                     continue
-                if not it.get("caption") or not {w + ".mp4", w + ".jpg"} <= names:
+                if not it.get("caption") or not {g + ".mp4", g + ".jpg"} <= names:
                     die(f"{z.name}: {w} の動画・サムネイル・投稿文がそろっていません。")
-                have.add(w)
+                have.add(g)
                 num += 1
-                new.append((f"{num:02d}", w, it["caption"]))
+                new.append((f"{num:02d}", w, g, it["caption"]))
             (ROOT / "media").mkdir(exist_ok=True)
-            for i, w, cap in new:
+            for i, w, g, cap in new:
                 for ext in ("mp4", "jpg"):
-                    (ROOT / "media" / f"{i}_{w}.{ext}").write_bytes(f.read(f"{w}.{ext}"))
-                posts.append(dict(id=i, word=w, video=f"media/{i}_{w}.mp4", cover=f"media/{i}_{w}.jpg",
-                                  caption=cap, status="draft"))
+                    (ROOT / "media" / f"{i}_{g}.{ext}").write_bytes(f.read(f"{g}.{ext}"))
+                entry = dict(id=i, word=w, video=f"media/{i}_{g}.mp4", cover=f"media/{i}_{g}.jpg",
+                             caption=cap, status="draft")
+                if g != w:
+                    entry["slug"] = g
+                posts.append(entry)
                 print("追加:", i, w)
         save(posts)
         (box / "done").mkdir(exist_ok=True)
@@ -300,6 +338,10 @@ def add(posts):
 
 def main():
     cmd, args = (sys.argv[1] if len(sys.argv) > 1 else "help"), sys.argv[2:]
+    if cmd not in ("add", "list", "check", "show", "approve", "unapprove",
+                   "post", "next", "mark", "token", "refresh"):
+        return print(__doc__)
+    need_data_dir()
     if cmd == "token":
         return make_token()
     if cmd == "refresh":
@@ -319,7 +361,7 @@ def main():
     if cmd == "check":
         e = env()
         acc = ig_account(e)
-        print(f"接続OK: @{acc['username']}")
+        print(f"接続OK  フォルダ: {ROOT.name}  →  投稿先: @{acc['username']}")
         try:
             q = api(e, "GET", f"/{acc['id']}/content_publishing_limit", fields="quota_usage")
             print("24時間以内のAPI投稿数:", q["data"][0].get("quota_usage", q["data"][0]))
@@ -334,11 +376,12 @@ def main():
     if cmd == "add":
         add(posts)
     elif cmd == "list":
+        print(f"[{ROOT.name}]")
         for p in posts:
-            print(p["id"], p["word"].ljust(8), LABEL[p["status"]], p.get("posted_at", ""))
+            print(p["id"], pad(p["word"]), LABEL[p["status"]], p.get("posted_at", ""))
     elif cmd == "show":
         for p in pick(posts, args):
-            print(f"[{p['id']} {p['word']}] {LABEL[p['status']]}\n{p['video']}\n{p['cover']}\n\n{p['caption']}\n")
+            print(f"[{ROOT.name} / {p['id']} {p['word']}] {LABEL[p['status']]}\n{p['video']}\n{p['cover']}\n\n{p['caption']}\n")
     elif cmd in ("approve", "unapprove", "mark"):
         for p in pick(posts, args):
             if p["status"] == "posted":
@@ -357,10 +400,8 @@ def main():
             publish(posts, next(p for p in posts if p["status"] == "publishing"))
         p = next((p for p in posts if p["status"] == "approved"), None)
         if not p:
-            return print("承認済みで未投稿のものはありません。")
+            return print(f"[{ROOT.name}] 承認済みで未投稿のものはありません。")
         publish(posts, p)
-    else:
-        print(__doc__)
 
 
 if __name__ == "__main__":

@@ -3,6 +3,7 @@
 !.env.example
 *.tmp
 __pycache__/
-inbox/*
-!inbox/.gitkeep
+**/inbox/*
+!**/inbox/.gitkeep
 code.txt
+.claude/settings.local.json
