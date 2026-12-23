@@ -10,6 +10,7 @@
   python post.py post 03      承認済みの03を投稿
   python post.py next         承認済みのうち一番番号の小さい1本を投稿
   python post.py mark 01      手動で投稿済みのものを投稿済みにする
+  python post.py token        ログイン後のURLからアクセストークンを作る（code.txt を読む）
   python post.py refresh      アクセストークンの残り日数を確認する
 
 統合ログイン（Instagram API with Unified Login）方式に対応しています。
@@ -19,12 +20,14 @@ from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-ENV, POSTS = ROOT / ".env", ROOT / "posts.json"
+ENV, POSTS, CODE = ROOT / ".env", ROOT / "posts.json", ROOT / "code.txt"
 LABEL = {"draft": "未承認", "approved": "承認済み", "publishing": "要確認", "posted": "投稿済み"}
 TOKEN_HELP = (
     "トークンを作り直すには、developers.facebook.com でアプリを開き、\n"
-    "  ユースケース → Instagram → API setup with Unified login → Generate access tokens\n"
-    "の「Generate token」を押して、新しい値を .env の IG_ACCESS_TOKEN に貼り替えてください。"
+    "  Instagram → API setup with Unified login → 2. アクセストークンを生成する\n"
+    "の「アカウントを追加」からトークンを作り直し、.env の IG_ACCESS_TOKEN に貼り替えてください。\n"
+    "（この画面が使えない場合は、同じ画面の「ログインURL」を開いて許可し、\n"
+    "  戻ってきたURLを code.txt に貼って python post.py token を実行します）"
 )
 for s in (sys.stdout, sys.stderr):
     if hasattr(s, "reconfigure"):
@@ -35,7 +38,7 @@ def die(msg):
     sys.exit("エラー: " + msg)
 
 
-def env():
+def env(require=("IG_ACCESS_TOKEN", "MEDIA_BASE_URL")):
     if not ENV.exists():
         die(".env がありません。.env.example をコピーして作ってください。")
     d = {}
@@ -43,7 +46,7 @@ def env():
         if "=" in line and not line.lstrip().startswith("#"):
             k, v = line.split("=", 1)
             d[k.strip()] = v.strip().strip("\"'")
-    for k in ("IG_ACCESS_TOKEN", "MEDIA_BASE_URL"):
+    for k in require:
         if not d.get(k):
             die(f".env の {k} が空です。")
     return d
@@ -53,6 +56,73 @@ def save_atomic(path, text):
     tmp = path.with_name(path.name + ".tmp")
     tmp.write_text(text, encoding="utf-8")
     os.replace(tmp, path)
+
+
+def set_env(key, value):
+    """.env の1行だけ差し替える（他の行とコメントはそのまま残す）。"""
+    out, done = [], False
+    for line in ENV.read_text(encoding="utf-8-sig").splitlines():
+        if "=" in line and not line.lstrip().startswith("#") and line.split("=", 1)[0].strip() == key:
+            out.append(f"{key}={value}")
+            done = True
+        else:
+            out.append(line)
+    if not done:
+        out.append(f"{key}={value}")
+    save_atomic(ENV, "\n".join(out) + "\n")
+
+
+def oauth(e, **params):
+    """トークン発行のエンドポイント。app secret は画面に出さない。"""
+    secret = e["IG_APP_SECRET"]
+    host = e.get("API_HOST", "https://graph.facebook.com")
+    url = (host + "/" + e.get("API_VERSION", "v27.0") + "/oauth/access_token?"
+           + urllib.parse.urlencode(params))
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url), timeout=60) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as x:
+        body = x.read().decode("utf-8", "replace").replace(secret, "***")
+        try:
+            body = json.loads(body)["error"]["message"]
+        except Exception:
+            pass
+        raise RuntimeError(f"トークン発行の応答 {x.code}: {body}") from None
+    except (urllib.error.URLError, OSError) as x:
+        raise RuntimeError(f"通信に失敗しました: {getattr(x, 'reason', x)}") from None
+
+
+def make_token():
+    """ログイン後に戻ってきたURLの code を、アクセストークンに交換して .env に保存する。"""
+    e = env(require=("IG_APP_ID", "IG_APP_SECRET", "MEDIA_BASE_URL"))
+    if not CODE.exists():
+        die("code.txt がありません。\n" + TOKEN_HELP)
+    raw = CODE.read_text(encoding="utf-8-sig").strip()
+    m = re.search(r"[?&#]code=([^&#\s]+)", raw) or re.fullmatch(r"[A-Za-z0-9_.\-]+", raw)
+    if not m:
+        die("code.txt から code を読み取れませんでした。\n  "
+            "ログイン後に戻ってきたページのURLを、そのまま貼り付けてください。")
+    code = urllib.parse.unquote(m.group(1) if m.groups() else m.group(0))
+    redirect = (e.get("IG_REDIRECT_URI") or e["MEDIA_BASE_URL"]).rstrip("/")
+    r = oauth(e, client_id=e["IG_APP_ID"], client_secret=e["IG_APP_SECRET"],
+              redirect_uri=redirect, code=code)
+    tok = r.get("access_token")
+    if not tok:
+        die("応答にアクセストークンがありませんでした。code.txt を作り直してください。")
+    try:  # 期限の長いトークンに交換できるなら交換する
+        r2 = oauth(e, grant_type="fb_exchange_token", client_id=e["IG_APP_ID"],
+                   client_secret=e["IG_APP_SECRET"], fb_exchange_token=tok)
+        if r2.get("access_token"):
+            tok, r = r2["access_token"], r2
+    except RuntimeError as x:
+        print("長期トークンへの交換は省略しました:", x)
+    set_env("IG_ACCESS_TOKEN", tok)
+    CODE.unlink()
+    exp = int(r.get("expires_in") or 0)
+    print(".env の IG_ACCESS_TOKEN を更新しました（値は表示しません）")
+    print(f"有効期限: 約{exp // 86400}日後" if exp else "有効期限: このトークンに期限はありません")
+    print("code.txt は使い切ったので削除しました。")
+    print("続けて python post.py check を実行してください。")
 
 
 def load():
@@ -230,6 +300,8 @@ def add(posts):
 
 def main():
     cmd, args = (sys.argv[1] if len(sys.argv) > 1 else "help"), sys.argv[2:]
+    if cmd == "token":
+        return make_token()
     if cmd == "refresh":
         e = env()
         try:

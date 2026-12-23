@@ -5,3 +5,4 @@
 __pycache__/
 inbox/*
 !inbox/.gitkeep
+code.txt
