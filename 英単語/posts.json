@@ -2718,5 +2718,299 @@
     "slug": "test48",
     "posted_at": "2026-12-27T01:17:54+09:00",
     "media_id": "18004931892045258"
+  },
+  {
+    "id": "271",
+    "word": "soup",
+    "video": "media/271_soup.mp4",
+    "cover": "media/271_soup.jpg",
+    "caption": "みそ汁も、英語なら miso soup🥣\n\n野菜スープ、みそ汁、なべのスープ、缶のスープ、スプーンで飲むスープ。\nスプーンですくう時は、drink ではなく eat soup と言うことが多いです。\n\n知っていた人はコメントに🥣\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "272",
+    "word": "salad",
+    "video": "media/272_salad.mp4",
+    "cover": "media/272_salad.jpg",
+    "caption": "ポテトサラダも、フルーツも salad🥗\n\n野菜サラダ、シーザーサラダ、ポテトサラダ、フルーツサラダ。\n発音は「サラダ」より、最初を強く「サァラド」に近い音です。\n\n好きなサラダは何番目ですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "273",
+    "word": "sushi",
+    "video": "media/273_sushi.mp4",
+    "cover": "media/273_sushi.jpg",
+    "caption": "sushi は、英語でもそのまま sushi🍣\n\nにぎり、盛り合わせ、のり巻き、回転ずし、手巻き。\n世界で通じる日本語のひとつです。\n\n最初に食べるネタは何ですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "274",
+    "word": "candy",
+    "video": "media/274_candy.mp4",
+    "cover": "media/274_candy.jpg",
+    "caption": "アメリカでは、チョコも candy の仲間🍬\n\n包み紙のあめ、ペロペロキャンディ、つえの形、びん入り、ハロウィンのお菓子。\nイギリスでは sweets と言うことが多いです。\n\n知らなかった人はコメントに🍬\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "275",
+    "word": "chocolate",
+    "video": "media/275_chocolate.mp4",
+    "cover": "media/275_chocolate.jpg",
+    "caption": "「チョコレート」と言うと伝わらない？🍫\n\nchocolate は「チョークレット」に近い音。\n最初を強く言って、終わりは短く。\n「レート」とのばさないのがコツです。\n\n声に出して言えた人はコメントに🍫\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "276",
+    "word": "honey",
+    "video": "media/276_honey.mp4",
+    "cover": "media/276_honey.jpg",
+    "caption": "大切な人も honey と呼ぶ🍯\n\nびんのはちみつ、とろりとたれるはちみつ、ホットケーキ、はちの巣。\nあまいものなので、恋人や家族を呼ぶときにも使います。\n\nはちみつ、何にかけますか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "277",
+    "word": "butter",
+    "video": "media/277_butter.mp4",
+    "cover": "media/277_butter.jpg",
+    "caption": "アメリカの発音では「バラー」に聞こえる🧈\n\nbutter の tt は、アメリカ英語では「ら」に近い音になります。\nwater が「ワーラー」に聞こえるのと同じです。\n\n言えた人はコメントに🧈\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "278",
+    "word": "salt",
+    "video": "media/278_salt.mp4",
+    "cover": "media/278_salt.jpg",
+    "caption": "塩は salt。では、しょっぱいは？🧂\n\n塩入れ、ひとつまみの塩、塩の湖、魚の塩焼き、ピンクの岩塩。\n「しょっぱい」は salty と言います。\n\nsalty まで知っていた人はコメントに🧂\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "279",
+    "word": "sugar",
+    "video": "media/279_sugar.mp4",
+    "cover": "media/279_sugar.jpg",
+    "caption": "s なのに「シュ」と読む、めずらしい単語🍚\n\n角砂糖、砂糖つぼ、コーヒー、さとうきび、わたあめ。\nsugar の最初は「シュ」の音です。\n\nコーヒーに砂糖、入れますか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "280",
+    "word": "oil",
+    "video": "media/280_oil.mp4",
+    "cover": "media/280_oil.jpg",
+    "caption": "料理の油も、石油も oil🛢️\n\nサラダ油、フライパンの油、オリーブオイル、ドラム缶、石油をくみ上げる機械。\n食べるものも、燃やすものも同じ単語です。\n\n知っていた人はコメントに🛢️\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "281",
+    "word": "pie",
+    "video": "media/281_pie.mp4",
+    "cover": "media/281_pie.jpg",
+    "caption": "円グラフは、英語で pie chart🥧\n\nチェリーパイ、アップルパイ、パンプキンパイ、窓辺のパイ。\n円グラフが pie chart なのは、切ったパイに形が似ているからです。\n\n知らなかった人はコメントに🥧\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "282",
+    "word": "juice",
+    "video": "media/282_juice.mp4",
+    "cover": "media/282_juice.jpg",
+    "caption": "コーラは juice じゃない？🧃\n\nオレンジ、りんご、いちご、しぼりたて、野菜。\njuice は、果物や野菜の汁のこと。\n炭酸の甘い飲み物は soda や soft drink と言います。\n\n知っていた人はコメントに🧃\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "283",
+    "word": "テスト49",
+    "video": "media/283_test49.mp4",
+    "cover": "media/283_test49.jpg",
+    "caption": "思い出すほど、忘れにくくなる🌱\n\n英単語テスト No.49（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n何問できたか、コメントで教えてください！\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test49"
+  },
+  {
+    "id": "284",
+    "word": "テスト50",
+    "video": "media/284_test50.mp4",
+    "cover": "media/284_test50.jpg",
+    "caption": "12問、一気にいきます🎬\n\n英単語テスト No.50（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\nいちばん迷ったのは何問目ですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test50"
+  },
+  {
+    "id": "285",
+    "word": "テスト51",
+    "video": "media/285_test51.mp4",
+    "cover": "media/285_test51.jpg",
+    "caption": "声に出して答えてみて🗣️\n\n英単語テスト No.51（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n全問できた人はコメントに💯\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test51"
+  },
+  {
+    "id": "286",
+    "word": "bottle",
+    "video": "media/286_bottle.mp4",
+    "cover": "media/286_bottle.jpg",
+    "caption": "ペットボトルは、英語で plastic bottle🍾\n\nガラスのびん、水のボトル、ほ乳びん、手紙入りのびん。\n「ペットボトル」のままだと、ほとんど伝わりません。\n\n知らなかった人は保存してください🍾\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "287",
+    "word": "bucket",
+    "video": "media/287_bucket.mp4",
+    "cover": "media/287_bucket.jpg",
+    "caption": "フライドチキンの入れ物も bucket🪣\n\n青いバケツ、水のバケツ、砂遊びのバケツ、チキンのバケツ、そうじのバケツ。\n「死ぬまでにやりたいことリスト」は bucket list と言います。\n\nやりたいことを1つ、コメントに書いてみてください！\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "288",
+    "word": "broom",
+    "video": "media/288_broom.mp4",
+    "cover": "media/288_broom.jpg",
+    "caption": "魔女が乗っているのは broom🧹\n\n庭のほうき、魔女のほうき、ちりとりとセットのほうき。\nちりとりは dustpan と言います。\n\n空を飛べるなら、どこへ行きますか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "289",
+    "word": "hammer",
+    "video": "media/289_hammer.mp4",
+    "cover": "media/289_hammer.jpg",
+    "caption": "裁判で鳴らす木づちは、別の名前がある🔨\n\nかなづち、くぎを打つハンマー、大きな木づち、裁判の木づち。\nハンマーの形ですが、裁判のものは gavel と呼びます。\n\n知っていた人はコメントに🔨\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "290",
+    "word": "saw",
+    "video": "media/290_saw.mp4",
+    "cover": "media/290_saw.jpg",
+    "caption": "「見た」の saw と、同じつづり🪚\n\n手で引くのこぎり、丸いのこぎり、チェーンソー、2人で使うのこぎり。\nsee（見る）の過去形も saw。\n絵で覚えれば、まよいません。\n\n気づいていた人はコメントに🪚\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "291",
+    "word": "screw",
+    "video": "media/291_screw.mp4",
+    "cover": "media/291_screw.jpg",
+    "caption": "ねじは screw、くぎは nail🔩\n\nぐるぐる回して入れるのが screw。\nたたいて打つのが nail。\nねじ回しは screwdriver と言います。\n\n家にドライバーはありますか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "292",
+    "word": "rope",
+    "video": "media/292_rope.mp4",
+    "cover": "media/292_rope.jpg",
+    "caption": "なわとびは jump rope🪢\n\nたばねたロープ、輪になったロープ、なわとび、つな引き、つり橋。\n細いひもは string、太くてじょうぶなのが rope です。\n\n二重とび、何回できましたか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "293",
+    "word": "chain",
+    "video": "media/293_chain.mp4",
+    "cover": "media/293_chain.jpg",
+    "caption": "チェーン店の「チェーン」も、この chain⛓️\n\n鉄のくさり、ネックレス、自転車のチェーン、いかりのくさり、かぎのくさり。\n輪がつながっているもの。\nお店がつながると chain store です。\n\n知っていた人はコメントに⛓️\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "294",
+    "word": "knife",
+    "video": "media/294_knife.mp4",
+    "cover": "media/294_knife.jpg",
+    "caption": "k は読みません。包丁も knife🔪\n\nテーブルナイフ、野菜を切る包丁、包丁立て、ステーキナイフ、折りたたみナイフ。\n2本以上は knives。f が v に変わります。\n\n読めた人はコメントに✋\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "295",
+    "word": "fork",
+    "video": "media/295_fork.mp4",
+    "cover": "media/295_fork.jpg",
+    "caption": "分かれ道も fork って知ってた？🍴\n\nフォーク、パスタを巻くフォーク、食器のセット、分かれ道、農作業のフォーク。\n先が分かれている形が fork。\n分かれ道は a fork in the road と言います。\n\nいちばん意外だったのはどれですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "296",
+    "word": "bowl",
+    "video": "media/296_bowl.mp4",
+    "cover": "media/296_bowl.jpg",
+    "caption": "金魚ばちも、お茶わんも bowl🥣\n\nスープの器、ごはん茶わん、犬の食器、金魚ばち、料理のボウル。\nball（ボール）とは、つづりも発音もちがいます。\n\nちがいを知っていた人はコメントに🥣\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "297",
+    "word": "kettle",
+    "video": "media/297_kettle.mp4",
+    "cover": "media/297_kettle.jpg",
+    "caption": "やかんも、電気ケトルも kettle🫖\n\n赤いやかん、火にかけたやかん、電気ケトル、お茶をいれるやかん、鉄びん。\nお茶を入れる「きゅうす」は teapot です。\n\nおうちで使っているのはどれですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "298",
+    "word": "テスト52",
+    "video": "media/298_test52.mp4",
+    "cover": "media/298_test52.jpg",
+    "caption": "後半で差がつきます🔥\n\n英単語テスト No.52（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n前半と後半、どちらがむずかしかったですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test52"
+  },
+  {
+    "id": "299",
+    "word": "テスト53",
+    "video": "media/299_test53.mp4",
+    "cover": "media/299_test53.jpg",
+    "caption": "答えが出る前に言えるかな？🏃\n\n英単語テスト No.53（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\nまちがえた単語をコメントに書いて覚えましょう！\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test53"
+  },
+  {
+    "id": "300",
+    "word": "テスト54",
+    "video": "media/300_test54.mp4",
+    "cover": "media/300_test54.jpg",
+    "caption": "この1本で、覚えた単語をチェック✅\n\n英単語テスト No.54（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n明日もう一度やってみたい人は保存しておいてください。\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test54"
+  },
+  {
+    "id": "301",
+    "word": "road",
+    "video": "media/301_road.mp4",
+    "cover": "media/301_road.jpg",
+    "caption": "road と street、何がちがう？🛣️\n\nまっすぐな道、山の道、工事中の道、さばくの道、十字路。\nroad は場所と場所をつなぐ道。\nstreet は、両側に建物がある街の通りのことが多いです。\n\n知っていた人はコメントに🛣️\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "302",
+    "word": "tunnel",
+    "video": "media/302_tunnel.mp4",
+    "cover": "media/302_tunnel.jpg",
+    "caption": "「トンネル」のままだと、少しちがう🚇\n\n英語の tunnel は「タヌル」に近い音。\n車のトンネル、電車のトンネル、水族館のトンネル、もぐらの穴、公園の遊具。\n\n声に出して言ってみてください！\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "303",
+    "word": "fence",
+    "video": "media/303_fence.mp4",
+    "cover": "media/303_fence.jpg",
+    "caption": "fence は、中と外を分けるもの🐑\n\n白いさく、牧場のさく、金網、板のへい、有刺鉄線。\n眠れない夜に数えるひつじも、fence をとびこえます。\n\nひつじを数えたことがある人はコメントに🐑\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "304",
+    "word": "gate",
+    "video": "media/304_gate.mp4",
+    "cover": "media/304_gate.jpg",
+    "caption": "空港の「ゲート」も、鳥居も gate⛩️\n\nお屋敷の門、神社の鳥居、牧場の木の門、空港の搭乗口、お城の門。\n鳥居は torii gate と紹介されることが多いです。\n\n知っていた人はコメントに⛩️\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "305",
+    "word": "wall",
+    "video": "media/305_wall.mp4",
+    "cover": "media/305_wall.jpg",
+    "caption": "部屋の壁も、万里の長城も wall🧱\n\nれんがの壁、部屋の壁、クライミングの壁。\n万里の長城は the Great Wall of China と言います。\n\n行ってみたい人はコメントに🧱\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "306",
+    "word": "roof",
+    "video": "media/306_roof.mp4",
+    "cover": "media/306_roof.jpg",
+    "caption": "車の屋根も roof🏠\n\n赤い屋根、かわら屋根、かやぶき屋根、ねこのいる屋根、荷物をのせた車の屋根。\n天井は ceiling。\n外側が roof、内側が ceiling です。\n\nちがいを知っていた人はコメントに🏠\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
   }
 ]
