@@ -2962,5 +2962,545 @@
     "slug": "tango_test54",
     "posted_at": "2026-12-27T01:59:44+09:00",
     "media_id": "18151473778598825"
+  },
+  {
+    "id": "271",
+    "word": "가면",
+    "video": "media/271_gamyeon.mp4",
+    "cover": "media/271_gamyeon.jpg",
+    "caption": "この2文字、顔をかくして変身します🎭\n\n🔴 ㄱ（g）＋ 🔵 ㅏ（a）＝ 가（カ）\n🔴 ㅁ（m）＋ 🔵 ㅕ（yeo）＋ 🔴 ㄴ（n）＝ 면（ミョン）\n\nつなげて 가면（カミョン・gamyeon）！\n\n絵を見て言えた人は、コメントに🎭\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "gamyeon"
+  },
+  {
+    "id": "272",
+    "word": "음표",
+    "video": "media/272_eumpyo.mp4",
+    "cover": "media/272_eumpyo.jpg",
+    "caption": "この2文字、楽譜の上に並んでいます🎵\n\n🔴 ㅇ（音なし）＋ 🔵 ㅡ（eu）＋ 🔴 ㅁ（m）＝ 음（ウム）\n🔴 ㅍ（p）＋ 🔵 ㅛ（yo）＝ 표（ピョ）\n\nつなげて 음표（ウムピョ・eumpyo）！\n\n絵を見て言えた人は、コメントに🎵\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "eumpyo"
+  },
+  {
+    "id": "273",
+    "word": "팽이",
+    "video": "media/273_paengi.mp4",
+    "cover": "media/273_paengi.jpg",
+    "caption": "この2文字、くるくる回るおもちゃです🌀\n\n🔴 ㅍ（p）＋ 🔵 ㅐ（ae）＋ 🔴 ㅇ（ng）＝ 팽（ペン）\n🔴 ㅇ（音なし）＋ 🔵 ㅣ（i）＝ 이（イ）\n\nつなげて 팽이（ペンイ・paengi）！\n\n絵を見て言えた人は、コメントに🌀\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "paengi"
+  },
+  {
+    "id": "274",
+    "word": "탱크",
+    "video": "media/274_taengkeu.mp4",
+    "cover": "media/274_taengkeu.jpg",
+    "caption": "この2文字、ゴゴゴと進みます🛡️\n\n🔴 ㅌ（t）＋ 🔵 ㅐ（ae）＋ 🔴 ㅇ（ng）＝ 탱（テン）\n🔴 ㅋ（k）＋ 🔵 ㅡ（eu）＝ 크（ク）\n\nつなげて 탱크（テンク・taengkeu）！\n\n絵を見て言えた人は、コメントに🛡️\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "taengkeu"
+  },
+  {
+    "id": "275",
+    "word": "케첩",
+    "video": "media/275_kecheop.mp4",
+    "cover": "media/275_kecheop.jpg",
+    "caption": "この2文字、オムライスにかけます🍅\n\n🔴 ㅋ（k）＋ 🔵 ㅔ（e）＝ 케（ケ）\n🔴 ㅊ（ch）＋ 🔵 ㅓ（eo）＋ 🔴 ㅂ（p）＝ 첩（チョプ）\n\nつなげて 케첩（ケチョプ・kecheop）！\n\n絵を見て言えた人は、コメントに🍅\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "kecheop"
+  },
+  {
+    "id": "276",
+    "word": "사탕",
+    "video": "media/276_satang.mp4",
+    "cover": "media/276_satang.jpg",
+    "caption": "この2文字、なめると甘いです🍭\n\n🔴 ㅅ（s）＋ 🔵 ㅏ（a）＝ 사（サ）\n🔴 ㅌ（t）＋ 🔵 ㅏ（a）＋ 🔴 ㅇ（ng）＝ 탕（タン）\n\nつなげて 사탕（サタン・satang）！\n\n絵を見て言えた人は、コメントに🍭\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "satang"
+  },
+  {
+    "id": "277",
+    "word": "텐트",
+    "video": "media/277_tenteu.mp4",
+    "cover": "media/277_tenteu.jpg",
+    "caption": "この2文字、キャンプで寝る場所です⛺\n\n🔴 ㅌ（t）＋ 🔵 ㅔ（e）＋ 🔴 ㄴ（n）＝ 텐（テン）\n🔴 ㅌ（t）＋ 🔵 ㅡ（eu）＝ 트（トゥ）\n\nつなげて 텐트（テントゥ・tenteu）！\n\n絵を見て言えた人は、コメントに⛺\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "tenteu"
+  },
+  {
+    "id": "278",
+    "word": "로켓",
+    "video": "media/278_roket.mp4",
+    "cover": "media/278_roket.jpg",
+    "caption": "この2文字、宇宙へ飛んでいきます🚀\n\n🔴 ㄹ（r）＋ 🔵 ㅗ（o）＝ 로（ロ）\n🔴 ㅋ（k）＋ 🔵 ㅔ（e）＋ 🔴 ㅅ（t）＝ 켓（ケッ）\n\nつなげて 로켓（ロケッ・roket）！\n\n絵を見て言えた人は、コメントに🚀\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "roket"
+  },
+  {
+    "id": "279",
+    "word": "트럭",
+    "video": "media/279_teureok.mp4",
+    "cover": "media/279_teureok.jpg",
+    "caption": "この2文字、荷物を運ぶ車です🚚\n\n🔴 ㅌ（t）＋ 🔵 ㅡ（eu）＝ 트（トゥ）\n🔴 ㄹ（r）＋ 🔵 ㅓ（eo）＋ 🔴 ㄱ（k）＝ 럭（ロク）\n\nつなげて 트럭（トゥロク・teureok）！\n\n絵を見て言えた人は、コメントに🚚\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "teureok"
+  },
+  {
+    "id": "280",
+    "word": "도넛",
+    "video": "media/280_doneot.mp4",
+    "cover": "media/280_doneot.jpg",
+    "caption": "この2文字、まん中に穴があります🍩\n\n🔴 ㄷ（d）＋ 🔵 ㅗ（o）＝ 도（ト）\n🔴 ㄴ（n）＋ 🔵 ㅓ（eo）＋ 🔴 ㅅ（t）＝ 넛（ノッ）\n\nつなげて 도넛（トノッ・doneot）！\n\n絵を見て言えた人は、コメントに🍩\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "doneot"
+  },
+  {
+    "id": "281",
+    "word": "둥지",
+    "video": "media/281_dungji.mp4",
+    "cover": "media/281_dungji.jpg",
+    "caption": "この2文字、鳥のおうちです🪺\n\n🔴 ㄷ（d）＋ 🔵 ㅜ（u）＋ 🔴 ㅇ（ng）＝ 둥（トゥン）\n🔴 ㅈ（j）＋ 🔵 ㅣ（i）＝ 지（チ）\n\nつなげて 둥지（トゥンジ・dungji）！\n※ ㅈ は、語の間だとにごってジャ行の音に近くなります\n\n絵を見て言えた人は、コメントに🪺\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "dungji"
+  },
+  {
+    "id": "282",
+    "word": "낚시",
+    "video": "media/282_naksi.mp4",
+    "cover": "media/282_naksi.jpg",
+    "caption": "この2文字、魚が食いつくのを待ちます🎣\n\n🔴 ㄴ（n）＋ 🔵 ㅏ（a）＋ 🔴 ㄲ（k）＝ 낚（ナク）\n🔴 ㅅ（s）＋ 🔵 ㅣ（i）＝ 시（シ）\n\nつなげて 낚시（ナクシ・naksi）！\n\n絵を見て言えた人は、コメントに🎣\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "naksi"
+  },
+  {
+    "id": "283",
+    "word": "単語テスト55",
+    "video": "media/283_tango_test55.mp4",
+    "cover": "media/283_tango_test55.jpg",
+    "caption": "韓国語 単語テスト #55🎯\n\n今回は12単語！\n🎭🎵🌀🛡️🍅🍭⛺🚀🚚🍩🪺🎣\n\n前半6問は、絵を見て韓国語で言う。\n後半6問は、ハングルを見て絵を思いうかべる。\n\n12問中、何問言えた？コメントで教えて👇\n\n#韓国語 #ハングル #韓国語単語",
+    "status": "draft",
+    "slug": "tango_test55"
+  },
+  {
+    "id": "284",
+    "word": "単語テスト56",
+    "video": "media/284_tango_test56.mp4",
+    "cover": "media/284_tango_test56.jpg",
+    "caption": "韓国語 単語テスト #56🎯\n\n今回は12単語！\n🎭🎵🌀🛡️🍅🍭⛺🚀🚚🍩🪺🎣\n\n前半6問は、絵を見て韓国語で言う。\n後半6問は、ハングルを見て絵を思いうかべる。\n\n12問中、何問言えた？コメントで教えて👇\n\n#韓国語 #ハングル #韓国語単語",
+    "status": "draft",
+    "slug": "tango_test56"
+  },
+  {
+    "id": "285",
+    "word": "単語テスト57",
+    "video": "media/285_tango_test57.mp4",
+    "cover": "media/285_tango_test57.jpg",
+    "caption": "韓国語 単語テスト #57🎯\n\n今回は12単語！\n🎭🎵🌀🛡️🍅🍭⛺🚀🚚🍩🪺🎣\n\n前半6問は、絵を見て韓国語で言う。\n後半6問は、ハングルを見て絵を思いうかべる。\n\n12問中、何問言えた？コメントで教えて👇\n\n#韓国語 #ハングル #韓国語単語",
+    "status": "draft",
+    "slug": "tango_test57"
+  },
+  {
+    "id": "286",
+    "word": "접시",
+    "video": "media/286_jeopsi.mp4",
+    "cover": "media/286_jeopsi.jpg",
+    "caption": "この2文字、料理をのせます🍽️\n\n🔴 ㅈ（j）＋ 🔵 ㅓ（eo）＋ 🔴 ㅂ（p）＝ 접（チョプ）\n🔴 ㅅ（s）＋ 🔵 ㅣ（i）＝ 시（シ）\n\nつなげて 접시（チョプシ・jeopsi）！\n\n絵を見て言えた人は、コメントに🍽️\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "jeopsi"
+  },
+  {
+    "id": "287",
+    "word": "보물",
+    "video": "media/287_bomul.mp4",
+    "cover": "media/287_bomul.jpg",
+    "caption": "この2文字、海賊が探しています💎\n\n🔴 ㅂ（b）＋ 🔵 ㅗ（o）＝ 보（ポ）\n🔴 ㅁ（m）＋ 🔵 ㅜ（u）＋ 🔴 ㄹ（l）＝ 물（ムル）\n\nつなげて 보물（ポムル・bomul）！\n\n絵を見て言えた人は、コメントに💎\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "bomul"
+  },
+  {
+    "id": "288",
+    "word": "어항",
+    "video": "media/288_eohang.mp4",
+    "cover": "media/288_eohang.jpg",
+    "caption": "この2文字、魚のおうちです🐠\n\n🔴 ㅇ（音なし）＋ 🔵 ㅓ（eo）＝ 어（オ）\n🔴 ㅎ（h）＋ 🔵 ㅏ（a）＋ 🔴 ㅇ（ng）＝ 항（ハン）\n\nつなげて 어항（オハン・eohang）！\n\n絵を見て言えた人は、コメントに🐠\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "eohang"
+  },
+  {
+    "id": "289",
+    "word": "치킨",
+    "video": "media/289_chikin.mp4",
+    "cover": "media/289_chikin.jpg",
+    "caption": "この2文字、韓国の夜食の定番です🍗\n\n🔴 ㅊ（ch）＋ 🔵 ㅣ（i）＝ 치（チ）\n🔴 ㅋ（k）＋ 🔵 ㅣ（i）＋ 🔴 ㄴ（n）＝ 킨（キン）\n\nつなげて 치킨（チキン・chikin）！\n\n絵を見て言えた人は、コメントに🍗\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "chikin"
+  },
+  {
+    "id": "290",
+    "word": "로봇",
+    "video": "media/290_robot.mp4",
+    "cover": "media/290_robot.jpg",
+    "caption": "この2文字、ウィーンと動きます🤖\n\n🔴 ㄹ（r）＋ 🔵 ㅗ（o）＝ 로（ロ）\n🔴 ㅂ（b）＋ 🔵 ㅗ（o）＋ 🔴 ㅅ（t）＝ 봇（ポッ）\n\nつなげて 로봇（ロボッ・robot）！\n※ ㅂ は、語の間だとにごってバ行の音に近くなります\n\n絵を見て言えた人は、コメントに🤖\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "robot"
+  },
+  {
+    "id": "291",
+    "word": "상어",
+    "video": "media/291_sangeo.mp4",
+    "cover": "media/291_sangeo.jpg",
+    "caption": "この2文字、海のこわい生き物です🦈\n\n🔴 ㅅ（s）＋ 🔵 ㅏ（a）＋ 🔴 ㅇ（ng）＝ 상（サン）\n🔴 ㅇ（音なし）＋ 🔵 ㅓ（eo）＝ 어（オ）\n\nつなげて 상어（サンオ・sangeo）！\n\n絵を見て言えた人は、コメントに🦈\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "sangeo"
+  },
+  {
+    "id": "292",
+    "word": "시장",
+    "video": "media/292_sijang.mp4",
+    "cover": "media/292_sijang.jpg",
+    "caption": "この2文字、新鮮な食べ物が並びます🥬\n\n🔴 ㅅ（s）＋ 🔵 ㅣ（i）＝ 시（シ）\n🔴 ㅈ（j）＋ 🔵 ㅏ（a）＋ 🔴 ㅇ（ng）＝ 장（チャン）\n\nつなげて 시장（シジャン・sijang）！\n※ ㅈ は、語の間だとにごってジャ行の音に近くなります\n\n絵を見て言えた人は、コメントに🥬\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "sijang"
+  },
+  {
+    "id": "293",
+    "word": "푸딩",
+    "video": "media/293_puding.mp4",
+    "cover": "media/293_puding.jpg",
+    "caption": "この2文字、ぷるぷるのおやつです🍮\n\n🔴 ㅍ（p）＋ 🔵 ㅜ（u）＝ 푸（プ）\n🔴 ㄷ（d）＋ 🔵 ㅣ（i）＋ 🔴 ㅇ（ng）＝ 딩（ティン）\n\nつなげて 푸딩（プディン・puding）！\n※ ㄷ は、語の間だとにごってダ行の音に近くなります\n\n絵を見て言えた人は、コメントに🍮\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "puding"
+  },
+  {
+    "id": "294",
+    "word": "거울",
+    "video": "media/294_geoul.mp4",
+    "cover": "media/294_geoul.jpg",
+    "caption": "この2文字、自分の顔が見えます🪞\n\n🔴 ㄱ（g）＋ 🔵 ㅓ（eo）＝ 거（コ）\n🔴 ㅇ（音なし）＋ 🔵 ㅜ（u）＋ 🔴 ㄹ（l）＝ 울（ウル）\n\nつなげて 거울（コウル・geoul）！\n\n絵を見て言えた人は、コメントに🪞\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "geoul"
+  },
+  {
+    "id": "295",
+    "word": "사슴",
+    "video": "media/295_saseum.mp4",
+    "cover": "media/295_saseum.jpg",
+    "caption": "この2文字、立派な角があります🦌\n\n🔴 ㅅ（s）＋ 🔵 ㅏ（a）＝ 사（サ）\n🔴 ㅅ（s）＋ 🔵 ㅡ（eu）＋ 🔴 ㅁ（m）＝ 슴（スム）\n\nつなげて 사슴（サスム・saseum）！\n\n絵を見て言えた人は、コメントに🦌\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "saseum"
+  },
+  {
+    "id": "296",
+    "word": "감자",
+    "video": "media/296_gamja.mp4",
+    "cover": "media/296_gamja.jpg",
+    "caption": "この2文字、土の中で育ちます🥔\n\n🔴 ㄱ（g）＋ 🔵 ㅏ（a）＋ 🔴 ㅁ（m）＝ 감（カム）\n🔴 ㅈ（j）＋ 🔵 ㅏ（a）＝ 자（チャ）\n\nつなげて 감자（カムジャ・gamja）！\n※ ㅈ は、語の間だとにごってジャ行の音に近くなります\n\n絵を見て言えた人は、コメントに🥔\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "gamja"
+  },
+  {
+    "id": "297",
+    "word": "토성",
+    "video": "media/297_toseong.mp4",
+    "cover": "media/297_toseong.jpg",
+    "caption": "この2文字、輪っかのある星です🪐\n\n🔴 ㅌ（t）＋ 🔵 ㅗ（o）＝ 토（ト）\n🔴 ㅅ（s）＋ 🔵 ㅓ（eo）＋ 🔴 ㅇ（ng）＝ 성（ソン）\n\nつなげて 토성（トソン・toseong）！\n\n絵を見て言えた人は、コメントに🪐\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "toseong"
+  },
+  {
+    "id": "298",
+    "word": "単語テスト58",
+    "video": "media/298_tango_test58.mp4",
+    "cover": "media/298_tango_test58.jpg",
+    "caption": "韓国語 単語テスト #58🎯\n\n今回は12単語！\n🍽️💎🐠🍗🤖🦈🥬🍮🪞🦌🥔🪐\n\n前半6問は、絵を見て韓国語で言う。\n後半6問は、ハングルを見て絵を思いうかべる。\n\n12問中、何問言えた？コメントで教えて👇\n\n#韓国語 #ハングル #韓国語単語",
+    "status": "draft",
+    "slug": "tango_test58"
+  },
+  {
+    "id": "299",
+    "word": "単語テスト59",
+    "video": "media/299_tango_test59.mp4",
+    "cover": "media/299_tango_test59.jpg",
+    "caption": "韓国語 単語テスト #59🎯\n\n今回は12単語！\n🍽️💎🐠🍗🤖🦈🥬🍮🪞🦌🥔🪐\n\n前半6問は、絵を見て韓国語で言う。\n後半6問は、ハングルを見て絵を思いうかべる。\n\n12問中、何問言えた？コメントで教えて👇\n\n#韓国語 #ハングル #韓国語単語",
+    "status": "draft",
+    "slug": "tango_test59"
+  },
+  {
+    "id": "300",
+    "word": "単語テスト60",
+    "video": "media/300_tango_test60.mp4",
+    "cover": "media/300_tango_test60.jpg",
+    "caption": "韓国語 単語テスト #60🎯\n\n今回は12単語！\n🍽️💎🐠🍗🤖🦈🥬🍮🪞🦌🥔🪐\n\n前半6問は、絵を見て韓国語で言う。\n後半6問は、ハングルを見て絵を思いうかべる。\n\n12問中、何問言えた？コメントで教えて👇\n\n#韓国語 #ハングル #韓国語単語",
+    "status": "draft",
+    "slug": "tango_test60"
+  },
+  {
+    "id": "301",
+    "word": "엽서",
+    "video": "media/301_yeopseo.mp4",
+    "cover": "media/301_yeopseo.jpg",
+    "caption": "この2文字、旅先から送ります📮\n\n🔴 ㅇ（音なし）＋ 🔵 ㅕ（yeo）＋ 🔴 ㅂ（p）＝ 엽（ヨプ）\n🔴 ㅅ（s）＋ 🔵 ㅓ（eo）＝ 서（ソ）\n\nつなげて 엽서（ヨプソ・yeopseo）！\n\n絵を見て言えた人は、コメントに📮\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "yeopseo"
+  },
+  {
+    "id": "302",
+    "word": "오븐",
+    "video": "media/302_obeun.mp4",
+    "cover": "media/302_obeun.jpg",
+    "caption": "この2文字、パンを焼く機械です🍞\n\n🔴 ㅇ（音なし）＋ 🔵 ㅗ（o）＝ 오（オ）\n🔴 ㅂ（b）＋ 🔵 ㅡ（eu）＋ 🔴 ㄴ（n）＝ 븐（プン）\n\nつなげて 오븐（オブン・obeun）！\n※ ㅂ は、語の間だとにごってバ行の音に近くなります\n\n絵を見て言えた人は、コメントに🍞\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "obeun"
+  },
+  {
+    "id": "303",
+    "word": "탁자",
+    "video": "media/303_takja.mp4",
+    "cover": "media/303_takja.jpg",
+    "caption": "この2文字、花や飲み物を置きます🪑\n\n🔴 ㅌ（t）＋ 🔵 ㅏ（a）＋ 🔴 ㄱ（k）＝ 탁（タク）\n🔴 ㅈ（j）＋ 🔵 ㅏ（a）＝ 자（チャ）\n\nつなげて 탁자（タクチャ・takja）！\n\n絵を見て言えた人は、コメントに🪑\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "takja"
+  },
+  {
+    "id": "304",
+    "word": "노을",
+    "video": "media/304_noeul.mp4",
+    "cover": "media/304_noeul.jpg",
+    "caption": "この2文字、夕方、空が赤くなります🌇\n\n🔴 ㄴ（n）＋ 🔵 ㅗ（o）＝ 노（ノ）\n🔴 ㅇ（音なし）＋ 🔵 ㅡ（eu）＋ 🔴 ㄹ（l）＝ 을（ウル）\n\nつなげて 노을（ノウル・noeul）！\n\n絵を見て言えた人は、コメントに🌇\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "noeul"
+  },
+  {
+    "id": "305",
+    "word": "학교",
+    "video": "media/305_hakgyo.mp4",
+    "cover": "media/305_hakgyo.jpg",
+    "caption": "この2文字、みんなで勉強する場所です🏫\n\n🔴 ㅎ（h）＋ 🔵 ㅏ（a）＋ 🔴 ㄱ（k）＝ 학（ハク）\n🔴 ㄱ（g）＋ 🔵 ㅛ（yo）＝ 교（キョ）\n\nつなげて 학교（ハッキョ・hakgyo）！\n\n絵を見て言えた人は、コメントに🏫\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "hakgyo"
+  },
+  {
+    "id": "306",
+    "word": "겨울",
+    "video": "media/306_gyeoul.mp4",
+    "cover": "media/306_gyeoul.jpg",
+    "caption": "この2文字、雪が降る季節です⛄\n\n🔴 ㄱ（g）＋ 🔵 ㅕ（yeo）＝ 겨（キョ）\n🔴 ㅇ（音なし）＋ 🔵 ㅜ（u）＋ 🔴 ㄹ（l）＝ 울（ウル）\n\nつなげて 겨울（キョウル・gyeoul）！\n\n絵を見て言えた人は、コメントに⛄\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "gyeoul"
+  },
+  {
+    "id": "307",
+    "word": "사진",
+    "video": "media/307_sajin.mp4",
+    "cover": "media/307_sajin.jpg",
+    "caption": "この2文字、パシャッと撮ります📸\n\n🔴 ㅅ（s）＋ 🔵 ㅏ（a）＝ 사（サ）\n🔴 ㅈ（j）＋ 🔵 ㅣ（i）＋ 🔴 ㄴ（n）＝ 진（チン）\n\nつなげて 사진（サジン・sajin）！\n※ ㅈ は、語の間だとにごってジャ行の音に近くなります\n\n絵を見て言えた人は、コメントに📸\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "sajin"
+  },
+  {
+    "id": "308",
+    "word": "안대",
+    "video": "media/308_andae.mp4",
+    "cover": "media/308_andae.jpg",
+    "caption": "この2文字、寝るときに目をおおいます😴\n\n🔴 ㅇ（音なし）＋ 🔵 ㅏ（a）＋ 🔴 ㄴ（n）＝ 안（アン）\n🔴 ㄷ（d）＋ 🔵 ㅐ（ae）＝ 대（テ）\n\nつなげて 안대（アンデ・andae）！\n※ ㄷ は、語の間だとにごってダ行の音に近くなります\n\n絵を見て言えた人は、コメントに😴\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "andae"
+  },
+  {
+    "id": "309",
+    "word": "마스크",
+    "video": "media/309_maseukeu.mp4",
+    "cover": "media/309_maseukeu.jpg",
+    "caption": "この3文字、読めたら笑っちゃうかも😷\n\n🔴 ㅁ（m）＋ 🔵 ㅏ（a）＝ 마（マ）\n🔴 ㅅ（s）＋ 🔵 ㅡ（eu）＝ 스（ス）\n🔴 ㅋ（k）＋ 🔵 ㅡ（eu）＝ 크（ク）\n\nつなげて 마스크（マスク・maseukeu）！\n\n絵を見て言えた人は、コメントに😷\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "maseukeu"
+  },
+  {
+    "id": "310",
+    "word": "키보드",
+    "video": "media/310_kibodeu.mp4",
+    "cover": "media/310_kibodeu.jpg",
+    "caption": "この3文字、文字を打つときに使います⌨️\n\n🔴 ㅋ（k）＋ 🔵 ㅣ（i）＝ 키（キ）\n🔴 ㅂ（b）＋ 🔵 ㅗ（o）＝ 보（ポ）\n🔴 ㄷ（d）＋ 🔵 ㅡ（eu）＝ 드（トゥ）\n\nつなげて 키보드（キボドゥ・kibodeu）！\n※ ㅂ は、語の間だとにごってバ行の音に近くなります\n※ ㄷ は、語の間だとにごってダ行の音に近くなります\n\n絵を見て言えた人は、コメントに⌨️\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "kibodeu"
+  },
+  {
+    "id": "311",
+    "word": "빨래",
+    "video": "media/311_ppallae.mp4",
+    "cover": "media/311_ppallae.jpg",
+    "caption": "この2文字、晴れた日に干します🧺\n\n🔴 ㅃ（pp）＋ 🔵 ㅏ（a）＋ 🔴 ㄹ（l）＝ 빨（ッパル）\n🔴 ㄹ（r）＋ 🔵 ㅐ（ae）＝ 래（レ）\n\nつなげて 빨래（ッパルレ・ppallae）！\n\n絵を見て言えた人は、コメントに🧺\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "ppallae"
+  },
+  {
+    "id": "312",
+    "word": "사다리",
+    "video": "media/312_sadari.mp4",
+    "cover": "media/312_sadari.jpg",
+    "caption": "この3文字、高いところに登ります🪜\n\n🔴 ㅅ（s）＋ 🔵 ㅏ（a）＝ 사（サ）\n🔴 ㄷ（d）＋ 🔵 ㅏ（a）＝ 다（タ）\n🔴 ㄹ（r）＋ 🔵 ㅣ（i）＝ 리（リ）\n\nつなげて 사다리（サダリ・sadari）！\n※ ㄷ は、語の間だとにごってダ行の音に近くなります\n\n絵を見て言えた人は、コメントに🪜\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "sadari"
+  },
+  {
+    "id": "313",
+    "word": "単語テスト61",
+    "video": "media/313_tango_test61.mp4",
+    "cover": "media/313_tango_test61.jpg",
+    "caption": "韓国語 単語テスト #61🎯\n\n今回は12単語！\n📮🍞🪑🌇🏫⛄📸😴😷⌨️🧺🪜\n\n前半6問は、絵を見て韓国語で言う。\n後半6問は、ハングルを見て絵を思いうかべる。\n\n12問中、何問言えた？コメントで教えて👇\n\n#韓国語 #ハングル #韓国語単語",
+    "status": "draft",
+    "slug": "tango_test61"
+  },
+  {
+    "id": "314",
+    "word": "単語テスト62",
+    "video": "media/314_tango_test62.mp4",
+    "cover": "media/314_tango_test62.jpg",
+    "caption": "韓国語 単語テスト #62🎯\n\n今回は12単語！\n📮🍞🪑🌇🏫⛄📸😴😷⌨️🧺🪜\n\n前半6問は、絵を見て韓国語で言う。\n後半6問は、ハングルを見て絵を思いうかべる。\n\n12問中、何問言えた？コメントで教えて👇\n\n#韓国語 #ハングル #韓国語単語",
+    "status": "draft",
+    "slug": "tango_test62"
+  },
+  {
+    "id": "315",
+    "word": "単語テスト63",
+    "video": "media/315_tango_test63.mp4",
+    "cover": "media/315_tango_test63.jpg",
+    "caption": "韓国語 単語テスト #63🎯\n\n今回は12単語！\n📮🍞🪑🌇🏫⛄📸😴😷⌨️🧺🪜\n\n前半6問は、絵を見て韓国語で言う。\n後半6問は、ハングルを見て絵を思いうかべる。\n\n12問中、何問言えた？コメントで教えて👇\n\n#韓国語 #ハングル #韓国語単語",
+    "status": "draft",
+    "slug": "tango_test63"
+  },
+  {
+    "id": "316",
+    "word": "도장",
+    "video": "media/316_dojang.mp4",
+    "cover": "media/316_dojang.jpg",
+    "caption": "この2文字、書類にポンと押します🟥\n\n🔴 ㄷ（d）＋ 🔵 ㅗ（o）＝ 도（ト）\n🔴 ㅈ（j）＋ 🔵 ㅏ（a）＋ 🔴 ㅇ（ng）＝ 장（チャン）\n\nつなげて 도장（トジャン・dojang）！\n※ ㅈ は、語の間だとにごってジャ行の音に近くなります\n\n絵を見て言えた人は、コメントに🟥\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "dojang"
+  },
+  {
+    "id": "317",
+    "word": "홍차",
+    "video": "media/317_hongcha.mp4",
+    "cover": "media/317_hongcha.jpg",
+    "caption": "この2文字、レモンを入れてもおいしい飲み物です🍋\n\n🔴 ㅎ（h）＋ 🔵 ㅗ（o）＋ 🔴 ㅇ（ng）＝ 홍（ホン）\n🔴 ㅊ（ch）＋ 🔵 ㅏ（a）＝ 차（チャ）\n\nつなげて 홍차（ホンチャ・hongcha）！\n\n絵を見て言えた人は、コメントに🍋\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "hongcha"
+  },
+  {
+    "id": "318",
+    "word": "드럼",
+    "video": "media/318_deureom.mp4",
+    "cover": "media/318_deureom.jpg",
+    "caption": "この2文字、バチでたたく楽器です🥁\n\n🔴 ㄷ（d）＋ 🔵 ㅡ（eu）＝ 드（トゥ）\n🔴 ㄹ（r）＋ 🔵 ㅓ（eo）＋ 🔴 ㅁ（m）＝ 럼（ロム）\n\nつなげて 드럼（トゥロム・deureom）！\n\n絵を見て言えた人は、コメントに🥁\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "deureom"
+  },
+  {
+    "id": "319",
+    "word": "수영",
+    "video": "media/319_suyeong.mp4",
+    "cover": "media/319_suyeong.jpg",
+    "caption": "この2文字、プールですることです🏊\n\n🔴 ㅅ（s）＋ 🔵 ㅜ（u）＝ 수（ス）\n🔴 ㅇ（音なし）＋ 🔵 ㅕ（yeo）＋ 🔴 ㅇ（ng）＝ 영（ヨン）\n\nつなげて 수영（スヨン・suyeong）！\n\n絵を見て言えた人は、コメントに🏊\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "suyeong"
+  },
+  {
+    "id": "320",
+    "word": "가을",
+    "video": "media/320_gaeul.mp4",
+    "cover": "media/320_gaeul.jpg",
+    "caption": "この2文字、葉っぱが色づく季節です🍂\n\n🔴 ㄱ（g）＋ 🔵 ㅏ（a）＝ 가（カ）\n🔴 ㅇ（音なし）＋ 🔵 ㅡ（eu）＋ 🔴 ㄹ（l）＝ 을（ウル）\n\nつなげて 가을（カウル・gaeul）！\n\n絵を見て言えた人は、コメントに🍂\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "gaeul"
+  },
+  {
+    "id": "321",
+    "word": "여름",
+    "video": "media/321_yeoreum.mp4",
+    "cover": "media/321_yeoreum.jpg",
+    "caption": "この2文字、海に行きたくなる季節です🏖️\n\n🔴 ㅇ（音なし）＋ 🔵 ㅕ（yeo）＝ 여（ヨ）\n🔴 ㄹ（r）＋ 🔵 ㅡ（eu）＋ 🔴 ㅁ（m）＝ 름（ルム）\n\nつなげて 여름（ヨルム・yeoreum）！\n\n絵を見て言えた人は、コメントに🏖️\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "yeoreum"
+  },
+  {
+    "id": "322",
+    "word": "대문",
+    "video": "media/322_daemun.mp4",
+    "cover": "media/322_daemun.jpg",
+    "caption": "この2文字、おうちの大きな入り口です🚪\n\n🔴 ㄷ（d）＋ 🔵 ㅐ（ae）＝ 대（テ）\n🔴 ㅁ（m）＋ 🔵 ㅜ（u）＋ 🔴 ㄴ（n）＝ 문（ムン）\n\nつなげて 대문（テムン・daemun）！\n\n絵を見て言えた人は、コメントに🚪\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "daemun"
+  },
+  {
+    "id": "323",
+    "word": "빨대",
+    "video": "media/323_ppaldae.mp4",
+    "cover": "media/323_ppaldae.jpg",
+    "caption": "この2文字、ジュースを吸うときに使います🥤\n\n🔴 ㅃ（pp）＋ 🔵 ㅏ（a）＋ 🔴 ㄹ（l）＝ 빨（ッパル）\n🔴 ㄷ（d）＋ 🔵 ㅐ（ae）＝ 대（テ）\n\nつなげて 빨대（ッパルテ・ppaldae）！\n\n絵を見て言えた人は、コメントに🥤\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "ppaldae"
+  },
+  {
+    "id": "324",
+    "word": "다리미",
+    "video": "media/324_darimi.mp4",
+    "cover": "media/324_darimi.jpg",
+    "caption": "この3文字、服のしわをのばします👕\n\n🔴 ㄷ（d）＋ 🔵 ㅏ（a）＝ 다（タ）\n🔴 ㄹ（r）＋ 🔵 ㅣ（i）＝ 리（リ）\n🔴 ㅁ（m）＋ 🔵 ㅣ（i）＝ 미（ミ）\n\nつなげて 다리미（タリミ・darimi）！\n\n絵を見て言えた人は、コメントに👕\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "darimi"
+  },
+  {
+    "id": "325",
+    "word": "티셔츠",
+    "video": "media/325_tisyeocheu.mp4",
+    "cover": "media/325_tisyeocheu.jpg",
+    "caption": "この3文字、夏に毎日着ます👕\n\n🔴 ㅌ（t）＋ 🔵 ㅣ（i）＝ 티（ティ）\n🔴 ㅅ（s）＋ 🔵 ㅕ（yeo）＝ 셔（ショ）\n🔴 ㅊ（ch）＋ 🔵 ㅡ（eu）＝ 츠（チュ）\n\nつなげて 티셔츠（ティショチュ・tisyeocheu）！\n\n絵を見て言えた人は、コメントに👕\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "tisyeocheu"
+  },
+  {
+    "id": "326",
+    "word": "서커스",
+    "video": "media/326_seokeoseu.mp4",
+    "cover": "media/326_seokeoseu.jpg",
+    "caption": "この3文字、ピエロや曲芸が見られます🎪\n\n🔴 ㅅ（s）＋ 🔵 ㅓ（eo）＝ 서（ソ）\n🔴 ㅋ（k）＋ 🔵 ㅓ（eo）＝ 커（コ）\n🔴 ㅅ（s）＋ 🔵 ㅡ（eu）＝ 스（ス）\n\nつなげて 서커스（ソコス・seokeoseu）！\n\n絵を見て言えた人は、コメントに🎪\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "seokeoseu"
+  },
+  {
+    "id": "327",
+    "word": "피아노",
+    "video": "media/327_piano.mp4",
+    "cover": "media/327_piano.jpg",
+    "caption": "この3文字、読めたら笑っちゃうかも🎹\n\n🔴 ㅍ（p）＋ 🔵 ㅣ（i）＝ 피（ピ）\n🔴 ㅇ（音なし）＋ 🔵 ㅏ（a）＝ 아（ア）\n🔴 ㄴ（n）＋ 🔵 ㅗ（o）＝ 노（ノ）\n\nつなげて 피아노（ピアノ・piano）！\n\n絵を見て言えた人は、コメントに🎹\n\n#韓国語 #ハングル #韓国語勉強 #韓国語初心者 #韓国語単語",
+    "status": "draft",
+    "slug": "piano"
+  },
+  {
+    "id": "328",
+    "word": "単語テスト64",
+    "video": "media/328_tango_test64.mp4",
+    "cover": "media/328_tango_test64.jpg",
+    "caption": "韓国語 単語テスト #64🎯\n\n今回は12単語！\n🟥🍋🥁🏊🍂🏖️🚪🥤👕👕🎪🎹\n\n前半6問は、絵を見て韓国語で言う。\n後半6問は、ハングルを見て絵を思いうかべる。\n\n12問中、何問言えた？コメントで教えて👇\n\n#韓国語 #ハングル #韓国語単語",
+    "status": "draft",
+    "slug": "tango_test64"
+  },
+  {
+    "id": "329",
+    "word": "単語テスト65",
+    "video": "media/329_tango_test65.mp4",
+    "cover": "media/329_tango_test65.jpg",
+    "caption": "韓国語 単語テスト #65🎯\n\n今回は12単語！\n🟥🍋🥁🏊🍂🏖️🚪🥤👕👕🎪🎹\n\n前半6問は、絵を見て韓国語で言う。\n後半6問は、ハングルを見て絵を思いうかべる。\n\n12問中、何問言えた？コメントで教えて👇\n\n#韓国語 #ハングル #韓国語単語",
+    "status": "draft",
+    "slug": "tango_test65"
+  },
+  {
+    "id": "330",
+    "word": "単語テスト66",
+    "video": "media/330_tango_test66.mp4",
+    "cover": "media/330_tango_test66.jpg",
+    "caption": "韓国語 単語テスト #66🎯\n\n今回は12単語！\n🟥🍋🥁🏊🍂🏖️🚪🥤👕👕🎪🎹\n\n前半6問は、絵を見て韓国語で言う。\n後半6問は、ハングルを見て絵を思いうかべる。\n\n12問中、何問言えた？コメントで教えて👇\n\n#韓国語 #ハングル #韓国語単語",
+    "status": "draft",
+    "slug": "tango_test66"
   }
 ]
