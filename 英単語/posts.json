@@ -3636,5 +3636,743 @@
     "slug": "test66",
     "posted_at": "2026-12-28T01:13:47+09:00",
     "media_id": "18492367567118781"
+  },
+  {
+    "id": "361",
+    "word": "curtain",
+    "video": "media/361_curtain.mp4",
+    "cover": "media/361_curtain.jpg",
+    "caption": "舞台の幕も curtain🎭\n\n窓のカーテン、劇場の幕、おふろのカーテン、風にゆれるレース。\n「カーテン」とのばさず、「カーァトゥン」に近い音です。\n\n舞台に立ったことがある人はコメントに🎭\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "362",
+    "word": "paper",
+    "video": "media/362_paper.mp4",
+    "cover": "media/362_paper.jpg",
+    "caption": "新聞も、折り紙も paper📰\n\n書類、紙ひこうき、新聞、折りづる、丸めた紙。\n紙は1枚、2枚と数えにくいので、a piece of paper や two sheets of paper と言います。\n\n鶴を折れる人はコメントに🙋\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "363",
+    "word": "ruler",
+    "video": "media/363_ruler.mp4",
+    "cover": "media/363_ruler.jpg",
+    "caption": "「定規」と「支配者」、同じ単語です📏\n\nまっすぐな定規、三角定規、線を引く定規、折りたたみ定規。\nrule には「治める」と「線を引く」の意味があります。\n\n知らなかった人はコメントに📏\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "364",
+    "word": "eraser",
+    "video": "media/364_eraser.mp4",
+    "cover": "media/364_eraser.jpg",
+    "caption": "消しゴムを rubber と言うのは、どこの国？\n\nアメリカでは eraser。\nイギリスでは rubber と言います。\nえんぴつの頭、黒板消し、形のおもしろい消しゴム。どれも eraser です。\n\n知っていた人はコメントに✏️\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "365",
+    "word": "glue",
+    "video": "media/365_glue.mp4",
+    "cover": "media/365_glue.jpg",
+    "caption": "のりは glue。海苔ではありません🧴\n\n液体のり、スティックのり、工作ののり、指がくっついた！\n食べる海苔は、英語でも nori や seaweed です。\n\n指がくっついたことがある人はコメントに😂\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "366",
+    "word": "tape",
+    "video": "media/366_tape.mp4",
+    "cover": "media/366_tape.jpg",
+    "caption": "「セロテープ」は、英語では通じない📦\n\nセロハンテープ、ガムテープ、メジャー、箱のテープ、マスキングテープ。\n文房具のテープは tape や Scotch tape。\nメジャーは tape measure です。\n\n知らなかった人は保存してください📦\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "367",
+    "word": "crayon",
+    "video": "media/367_crayon.mp4",
+    "cover": "media/367_crayon.jpg",
+    "caption": "クレヨンは crayon。発音は「クレイオン」🖍️\n\n赤いクレヨン、箱入りのクレヨン、虹の絵、かべの落書き。\nアメリカでは「クレイアン」に近く聞こえることもあります。\n\nかべに落書きしたことがある人はコメントに🖍️\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "368",
+    "word": "paint",
+    "video": "media/368_paint.mp4",
+    "cover": "media/368_paint.jpg",
+    "caption": "絵の具も、ペンキも paint🎨\n\nパレットの絵の具、ペンキの缶、チューブの絵の具、かべ塗り、絵を描くこと。\n「塗る」「描く」という動きも paint です。\n\nいちばん好きな色は何ですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "369",
+    "word": "magnet",
+    "video": "media/369_magnet.mp4",
+    "cover": "media/369_magnet.jpg",
+    "caption": "冷蔵庫のマグネットも magnet🧲\n\n馬のくつの形の磁石、冷蔵庫の磁石、車を持ち上げる磁石、棒磁石。\n発音は「マ」を強く「マァグニット」。\n\n旅行でマグネットを集めている人はコメントに🧲\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "370",
+    "word": "globe",
+    "video": "media/370_globe.mp4",
+    "cover": "media/370_globe.jpg",
+    "caption": "スノードームは、英語で snow globe🌐\n\n地球儀、地球、スノードーム、世界旅行。\n丸い球の形が globe のイメージ。\nglobal（世界的な）も、ここから来ています。\n\n行ってみたい国をコメントで教えてください！\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "371",
+    "word": "puzzle",
+    "video": "media/371_puzzle.mp4",
+    "cover": "media/371_puzzle.jpg",
+    "caption": "ルービックキューブも puzzle🧩\n\nパズルの1ピース、組み合わさったピース、立体パズル、あと1つで完成のパズル。\nジグソーパズルは jigsaw puzzle と言います。\n\n最後の1ピースがなくなったことがある人はコメントに🧩\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "372",
+    "word": "doll",
+    "video": "media/372_doll.mp4",
+    "cover": "media/372_doll.jpg",
+    "caption": "ひな人形も、マトリョーシカも doll🪆\n\n女の子の人形、ロシアの人形、ドールハウス、ひな人形。\n動物のぬいぐるみは stuffed animal と言います。\n\n子どものころ、人形を持っていましたか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "373",
+    "word": "テスト67",
+    "video": "media/373_test67.mp4",
+    "cover": "media/373_test67.jpg",
+    "caption": "ひと息ついて、力だめし☕\n\n英単語テスト No.67（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n何問できたか、コメントで教えてください！\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test67"
+  },
+  {
+    "id": "374",
+    "word": "テスト68",
+    "video": "media/374_test68.mp4",
+    "cover": "media/374_test68.jpg",
+    "caption": "友だちと勝負してみて🤝\n\n英単語テスト No.68（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\nいちばん迷ったのは何問目ですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test68"
+  },
+  {
+    "id": "375",
+    "word": "テスト69",
+    "video": "media/375_test69.mp4",
+    "cover": "media/375_test69.jpg",
+    "caption": "知っている単語でも、意外と出てこない😮\n\n英単語テスト No.69（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n全問できた人はコメントに💯\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test69"
+  },
+  {
+    "id": "376",
+    "word": "toy",
+    "video": "media/376_toy.mp4",
+    "cover": "media/376_toy.jpg",
+    "caption": "おもちゃは toy。では「おもちゃ屋さん」は？🧸\n\n汽車のおもちゃ、くまのぬいぐるみ、積み重ねる輪、おもちゃ箱。\nお店は toy store や toy shop と言います。\n\n子どものころ、宝物だったおもちゃは何ですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "377",
+    "word": "ant",
+    "video": "media/377_ant.mp4",
+    "cover": "media/377_ant.jpg",
+    "caption": "小さい「あり」と、おばさん。発音が近い？🐜\n\n黒いあり、行列、赤いあり、ありの巣。\naunt（おばさん）を ant と同じ音で言う地域もあります。\n\n知っていた人はコメントに🐜\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "378",
+    "word": "beetle",
+    "video": "media/378_beetle.mp4",
+    "cover": "media/378_beetle.jpg",
+    "caption": "かぶとむしも、くわがたも beetle🪲\n\nかぶとむし、くわがた、緑のこがねむし、飛ぶところ。\nかたい羽をもつ虫は、まとめて beetle と言います。\n\nかぶと派？くわがた派？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "379",
+    "word": "dragonfly",
+    "video": "media/379_dragonfly.mp4",
+    "cover": "media/379_dragonfly.jpg",
+    "caption": "とんぼは「ドラゴン＋フライ」🐉\n\n青いとんぼ、赤とんぼ、夕焼けのとんぼ、虫とり。\ndragon は竜、fly は飛ぶ虫。\n強そうな名前ですね。\n\n名前がかっこいいと思った人はコメントに🐉\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "380",
+    "word": "worm",
+    "video": "media/380_worm.mp4",
+    "cover": "media/380_worm.jpg",
+    "caption": "worm の発音は「ウォーム」じゃない🪱\n\nみみず、りんごの虫、土の中、つりのえさ。\nwarm（あたたかい）とまちがえやすい単語です。\nworm は、口をあまり開けずに「ワーム」に近い音。\n\n言い分けられた人はコメントに🪱\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "381",
+    "word": "jellyfish",
+    "video": "media/381_jellyfish.mp4",
+    "cover": "media/381_jellyfish.jpg",
+    "caption": "くらげは「ゼリーの魚」？🪼\n\nピンクのくらげ、海の中のくらげ、光るくらげ、砂浜のくらげ。\njelly + fish で jellyfish。\nでも、魚の仲間ではありません。\n\n水族館でずっと見ていられる人はコメントに🪼\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "382",
+    "word": "starfish",
+    "video": "media/382_starfish.mp4",
+    "cover": "media/382_starfish.jpg",
+    "caption": "ヒトデは「星の魚」⭐\n\nオレンジのヒトデ、砂浜のヒトデ、岩のヒトデ、親子のヒトデ。\nstar + fish で starfish。\n日本語は「人の手」、英語は「星」に見えたんですね。\n\nどちらに見えますか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "383",
+    "word": "lobster",
+    "video": "media/383_lobster.mp4",
+    "cover": "media/383_lobster.jpg",
+    "caption": "ロブスターは、はさみが大きい🦞\n\n赤いロブスター、青いロブスター、料理、海の岩かげ。\n生きているときは青っぽい色や茶色が多く、ゆでると赤くなります。\n\n知らなかった人はコメントに🦞\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "384",
+    "word": "shrimp",
+    "video": "media/384_shrimp.mp4",
+    "cover": "media/384_shrimp.jpg",
+    "caption": "えびは、大きさで名前が変わる？🍤\n\n小さめのえび、えびフライ、えびのカクテル、おすし。\nアメリカでは shrimp、イギリスでは prawn をよく使います。\n大きなロブスターは lobster です。\n\nえびフライが好きな人はコメントに🍤\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "385",
+    "word": "squid",
+    "video": "media/385_squid.mp4",
+    "cover": "media/385_squid.jpg",
+    "caption": "いかは squid。料理になると名前が変わる🦑\n\n泳ぐいか、赤いいか、いかリング、光るいか。\nメニューでは calamari と書かれていることがよくあります。\n\n旅行の前に保存しておいてください🦑\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "386",
+    "word": "seahorse",
+    "video": "media/386_seahorse.mp4",
+    "cover": "media/386_seahorse.jpg",
+    "caption": "タツノオトシゴは「海の馬」🐴\n\n黄色、むらさき、仲よしの2匹、赤ちゃんがいっぱい。\nsea + horse で seahorse。\n赤ちゃんをおなかの袋で育てるのは、お父さんです。\n\n知っていた人はコメントに💙\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "387",
+    "word": "lizard",
+    "video": "media/387_lizard.mp4",
+    "cover": "media/387_lizard.jpg",
+    "caption": "とかげは lizard。やもりは？🦎\n\n緑のとかげ、かべのやもり、とげのあるとかげ、ひなたぼっこ。\nやもりは gecko と言います。\ngecko も lizard の仲間です。\n\nさわれる人はコメントに🦎\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "388",
+    "word": "テスト70",
+    "video": "media/388_test70.mp4",
+    "cover": "media/388_test70.jpg",
+    "caption": "苦手な1語を見つけよう🔍\n\n英単語テスト No.70（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n前半と後半、どちらがむずかしかったですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test70"
+  },
+  {
+    "id": "389",
+    "word": "テスト71",
+    "video": "media/389_test71.mp4",
+    "cover": "media/389_test71.jpg",
+    "caption": "英語の反射神経テスト🥊\n\n英単語テスト No.71（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\nまちがえた単語をコメントに書いて覚えましょう！\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test71"
+  },
+  {
+    "id": "390",
+    "word": "テスト72",
+    "video": "media/390_test72.mp4",
+    "cover": "media/390_test72.jpg",
+    "caption": "今日の12問、始めます📝\n\n英単語テスト No.72（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n明日もう一度やってみたい人は保存しておいてください。\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test72"
+  },
+  {
+    "id": "391",
+    "word": "crocodile",
+    "video": "media/391_crocodile.mp4",
+    "cover": "media/391_crocodile.jpg",
+    "caption": "わには crocodile？ alligator？🐊\n\n水にひそむわに、たまごの赤ちゃん、わに革のかばん、鳥とわに。\n口の先がとがっているのが crocodile。\n丸くて幅が広いのが alligator と言われます。\n\n見分けられた人はコメントに🐊\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "392",
+    "word": "beach",
+    "video": "media/392_beach.mp4",
+    "cover": "media/392_beach.jpg",
+    "caption": "beach は、のばして「ビーチ」🏖️\n\nパラソルのある浜、夕日の浜、砂のお城、ビーチチェア。\n「イ」を長めに、口を横に引いて言うのがコツです。\n\n海派？山派？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "393",
+    "word": "desert",
+    "video": "media/393_desert.mp4",
+    "cover": "media/393_desert.jpg",
+    "caption": "さばくの desert と、デザートの dessert🏜️\n\n砂の山、らくだの列、夜のさばく、オアシス。\n食べるデザートは s が2つで dessert。\n強く読む場所もちがいます。\n\n「甘いものは s を2つ」と覚えましょう🍰\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "394",
+    "word": "forest",
+    "video": "media/394_forest.mp4",
+    "cover": "media/394_forest.jpg",
+    "caption": "「森」にも、大きさで呼び方がある🌲\n\nもみの木の森、しかのいる森、紅葉の森、夜の森、くまのいる森。\n広くて深い森は forest。\n小さめの林は woods と言うことが多いです。\n\n森林浴が好きな人はコメントに🌲\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "395",
+    "word": "lake",
+    "video": "media/395_lake.mp4",
+    "cover": "media/395_lake.jpg",
+    "caption": "湖は lake。池は pond🏞️\n\n山と湖、ボート、白鳥のいる湖、こおった湖、夜の湖。\n大きいのが lake、小さいのが pond です。\n名前につけるときは Lake Biwa のように前に置きます。\n\n行ったことがある湖はどこですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "396",
+    "word": "waterfall",
+    "video": "media/396_waterfall.mp4",
+    "cover": "media/396_waterfall.jpg",
+    "caption": "滝は「水が落ちる」で waterfall💧\n\n岩の間の滝、虹のかかる滝、段になった滝、滝行、こおった滝。\nwater + fall。見たままの名前です。\nナイアガラの滝は Niagara Falls と言います。\n\n滝に打たれてみたい人はコメントに🙏\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "397",
+    "word": "volcano",
+    "video": "media/397_volcano.mp4",
+    "cover": "media/397_volcano.jpg",
+    "caption": "富士山も volcano🌋\n\n噴火する火山、けむりの出る火山、溶岩、富士山、理科の実験。\n発音は「ボルケイノ」。「ケイ」を強く言います。\n富士山は今も活火山とされています。\n\n知っていた人はコメントに🌋\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "398",
+    "word": "cave",
+    "video": "media/398_cave.mp4",
+    "cover": "media/398_cave.jpg",
+    "caption": "どうくつの中で光る目。なにかな？🦇\n\n岩のどうくつ、暗やみの目、探検、青のどうくつ、昔の壁画。\n大きなどうくつは cavern と呼ぶこともあります。\n\n入ってみたい人はコメントに🔦\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "399",
+    "word": "rock",
+    "video": "media/399_rock.mp4",
+    "cover": "media/399_rock.jpg",
+    "caption": "じゃんけんのグーは rock✊\n\n大きな岩、積み重ねた石、ロック音楽、岩山、じゃんけん。\n英語のじゃんけんは rock, paper, scissors。\nグー、パー、チョキの順番です。\n\n最初はグー！何を出しますか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "400",
+    "word": "sand",
+    "video": "media/400_sand.mp4",
+    "cover": "media/400_sand.jpg",
+    "caption": "砂時計は、英語で hourglass⏳\n\n砂の山、砂時計、手からこぼれる砂、砂浜の足あと、砂場。\n砂は数えにくいので、ふつう s をつけません。\n公園の砂場は sandbox と言います。\n\n砂場でよく遊んだ人はコメントに⏳\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "401",
+    "word": "grass",
+    "video": "media/401_grass.mp4",
+    "cover": "media/401_grass.jpg",
+    "caption": "glass と grass、言い分けられる？🌱\n\n草、牧場の草、芝刈り、草の上で昼寝、ねこ草。\nガラスは glass、草は grass。\nちがいは l と r だけです。\n\n「立入禁止」は Keep off the grass。\n見たことがある人はコメントに🌱\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "402",
+    "word": "seed",
+    "video": "media/402_seed.mp4",
+    "cover": "media/402_seed.jpg",
+    "caption": "すいかの種も、ひまわりの種も seed🌻\n\n茶色い種、芽を出す種、ひまわりの種、すいかの種、種の袋。\n桃のような大きな種は pit や stone と言います。\n\nすいかの種、食べてしまったことはありますか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "403",
+    "word": "テスト73",
+    "video": "media/403_test73.mp4",
+    "cover": "media/403_test73.jpg",
+    "caption": "英語だけで考える1分間⏱️\n\n英単語テスト No.73（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n何問できたか、コメントで教えてください！\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test73"
+  },
+  {
+    "id": "404",
+    "word": "テスト74",
+    "video": "media/404_test74.mp4",
+    "cover": "media/404_test74.jpg",
+    "caption": "絵と英語、すぐにつながる？🔗\n\n英単語テスト No.74（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\nいちばん迷ったのは何問目ですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test74"
+  },
+  {
+    "id": "405",
+    "word": "テスト75",
+    "video": "media/405_test75.mp4",
+    "cover": "media/405_test75.jpg",
+    "caption": "まちがえても大丈夫。2回目が本番🔁\n\n英単語テスト No.75（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n全問できた人はコメントに💯\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test75"
+  },
+  {
+    "id": "406",
+    "word": "root",
+    "video": "media/406_root.mp4",
+    "cover": "media/406_root.jpg",
+    "caption": "にんじんは、実は root だった🥕\n\n木の根っこ、にんじん、大木の根、歯の根もと、水の中の根。\nにんじんや大根のような野菜は root vegetable と呼ばれます。\n\n知っていた人はコメントに🥕\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "407",
+    "word": "rose",
+    "video": "media/407_rose.mp4",
+    "cover": "media/407_rose.jpg",
+    "caption": "rose は「上がる」の過去形でもある🌹\n\n赤いばら、花束、青むらさきのばら、ばらのアーチ、ガラスの中のばら。\nrise（上がる）の過去形も rose。\nつづりも発音も同じです。\n\n好きなばらの色は何ですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "408",
+    "word": "sunflower",
+    "video": "media/408_sunflower.mp4",
+    "cover": "media/408_sunflower.jpg",
+    "caption": "ひまわりは「太陽の花」🌻\n\n1本のひまわり、ひまわり畑、花びん、ハムスターの好物。\nsun + flower で sunflower。\n覚えやすい名前ですね。\n\nひまわり畑に行ったことがある人はコメントに🌻\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "409",
+    "word": "cactus",
+    "video": "media/409_cactus.mp4",
+    "cover": "media/409_cactus.jpg",
+    "caption": "サボテンが2つ以上なら、cactuses？🌵\n\n背の高いサボテン、丸いサボテン、うちわの形、小さな鉢植え。\n2つ以上は cacti（カクタイ）。\ncactuses と言っても大丈夫です。\n\n育てている人はコメントに🌵\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "410",
+    "word": "bamboo",
+    "video": "media/410_bamboo.mp4",
+    "cover": "media/410_bamboo.jpg",
+    "caption": "竹は bamboo。強く読むのは後ろ🎋\n\n竹、竹林の道、たけのこ、竹のせいろ、パンダのごはん。\nたけのこは bamboo shoot と言います。\n「バンブー」の「ブー」を強く！\n\nたけのこ、好きですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "411",
+    "word": "branch",
+    "video": "media/411_branch.mp4",
+    "cover": "media/411_branch.jpg",
+    "caption": "お店の「支店」も branch🌿\n\n葉のついた枝、花の枝、小鳥の枝、雪の枝、犬がくわえた枝。\n木の幹から分かれるので、会社や銀行の支店も branch と言います。\n\n知っていた人はコメントに🌿\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "412",
+    "word": "lightning",
+    "video": "media/412_lightning.mp4",
+    "cover": "media/412_lightning.jpg",
+    "caption": "光るのは lightning、鳴るのは thunder⚡\n\n雲から落ちるいなずま、街のいなずま、注意のマーク、かみなり様。\n日本語の「かみなり」は、英語では2つに分かれます。\n\nかみなりが苦手な人はコメントに🙋\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "413",
+    "word": "earth",
+    "video": "media/413_earth.mp4",
+    "cover": "media/413_earth.jpg",
+    "caption": "地球だけじゃない。「土」も earth🌍\n\n青い地球、太陽のまわりを回る地球、月から見た地球、手の中の土。\n最後の th は、舌を軽くかむ音です。\n\n土の意味を知っていた人はコメントに🌱\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "414",
+    "word": "planet",
+    "video": "media/414_planet.mp4",
+    "cover": "media/414_planet.jpg",
+    "caption": "惑星は planet。では、恒星は？🪐\n\n輪のある土星、大きな木星、太陽系、赤い火星、ロケットの旅。\n自分で光る太陽のような星は star。\nそのまわりを回るのが planet です。\n\n行ってみたい星はどれですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "415",
+    "word": "ice",
+    "video": "media/415_ice.mp4",
+    "cover": "media/415_ice.jpg",
+    "caption": "「アイス食べたい」を ice と言うと…？🧊\n\n四角い氷、冷たい飲み物、氷山、かき氷、すべる道。\nice だけだと「氷」の意味。\n食べるアイスは ice cream と言いましょう🍨\n\n知らなかった人は保存してください🧊\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "416",
+    "word": "sky",
+    "video": "media/416_sky.mp4",
+    "cover": "media/416_sky.jpg",
+    "caption": "青空も、星空も sky☁️\n\n昼の空、夕焼けの空、天の川の夜空、気球の空。\nふつうは the をつけて the sky と言います。\n空はひとつしかないからです。\n\nいま、そちらの空はどんな色ですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "417",
+    "word": "nut",
+    "video": "media/417_nut.mp4",
+    "cover": "media/417_nut.jpg",
+    "caption": "くるみも、ねじの相手も nut🔩\n\n木の実、ミックスナッツ、金属のナット、りすのどんぐり、くるみ割り。\nボルトとナットの「ナット」も同じ単語です。\n\nいちばん意外だったのはどれですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "418",
+    "word": "テスト76",
+    "video": "media/418_test76.mp4",
+    "cover": "media/418_test76.jpg",
+    "caption": "3秒あれば十分？⏳\n\n英単語テスト No.76（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n前半と後半、どちらがむずかしかったですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test76"
+  },
+  {
+    "id": "419",
+    "word": "テスト77",
+    "video": "media/419_test77.mp4",
+    "cover": "media/419_test77.jpg",
+    "caption": "これが全部言えたら自信をもって😊\n\n英単語テスト No.77（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\nまちがえた単語をコメントに書いて覚えましょう！\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test77"
+  },
+  {
+    "id": "420",
+    "word": "テスト78",
+    "video": "media/420_test78.mp4",
+    "cover": "media/420_test78.jpg",
+    "caption": "最後まで満点でいけるかな？🏁\n\n英単語テスト No.78（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n明日もう一度やってみたい人は保存しておいてください。\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test78"
+  },
+  {
+    "id": "421",
+    "word": "helicopter",
+    "video": "media/421_helicopter.mp4",
+    "cover": "media/421_helicopter.jpg",
+    "caption": "ヘリコプターは helicopter🚁\n\n赤いヘリ、山の救助、屋上のヘリポート。\n「H」のマークの場所は helipad や heliport と言います。\nドローンは drone で、別の名前です。\n\n乗ってみたい人はコメントに🚁\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "422",
+    "word": "motorcycle",
+    "video": "media/422_motorcycle.mp4",
+    "cover": "media/422_motorcycle.jpg",
+    "caption": "英語の bike は、ふつう自転車🏍️\n\n赤いバイク、ツーリング、白バイ、オフロード、サイドカーの犬。\n「バイクに乗る」を bike と言うと、自転車だと思われがち。\nmotorcycle と言えば安心です。\n\n知らなかった人は保存してください🏍️\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "423",
+    "word": "taxi",
+    "video": "media/423_taxi.mp4",
+    "cover": "media/423_taxi.jpg",
+    "caption": "タクシーは taxi。cab とも言う🚕\n\n黄色いタクシー、街のタクシー、黒いタクシー、夜のタクシー。\nアメリカでは cab、ロンドンの黒いタクシーは black cab とも呼びます。\n\n海外で乗ったことはありますか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "424",
+    "word": "tractor",
+    "video": "media/424_tractor.mp4",
+    "cover": "media/424_tractor.jpg",
+    "caption": "トラックとトラクター、もとは同じ「引く」？🚜\n\n緑のトラクター、畑を耕すところ、干し草を運ぶところ、おもちゃ。\ntractor のもとの意味は「引っぱるもの」。\n\n運転してみたい人はコメントに🚜\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "425",
+    "word": "sled",
+    "video": "media/425_sled.mp4",
+    "cover": "media/425_sled.jpg",
+    "caption": "サンタさんのそりは、別の名前がある🎅\n\n木のそり、雪の坂、サンタのそり、うき輪のそり、犬ぞり。\n子どもの雪遊びは sled。\nサンタの大きなそりは sleigh と言います。\n\n知っていた人はコメントに🎅\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "426",
+    "word": "anchor",
+    "video": "media/426_anchor.mp4",
+    "cover": "media/426_anchor.jpg",
+    "caption": "ニュースの「アンカー」も、この anchor⚓\n\n鉄のいかり、海の底、うでの絵、マーク、船のいかり。\n番組の中心で支える人なので、anchor と呼びます。\nch は「ク」と読みます。\n\n読めた人はコメントに⚓\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "427",
+    "word": "canoe",
+    "video": "media/427_canoe.mp4",
+    "cover": "media/427_canoe.jpg",
+    "caption": "カヌーは、後ろを強く「カヌー」🛶\n\n赤いカヌー、2人でこぐカヌー、上から見たカヌー、急な川。\ncanoe のつづりは、少し変わっています。\nカヤックは kayak です。\n\nこいだことがある人はコメントに🛶\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "428",
+    "word": "wagon",
+    "video": "media/428_wagon.mp4",
+    "cover": "media/428_wagon.jpg",
+    "caption": "車だけじゃない。荷物をのせる台車も wagon🛒\n\n赤い手押しワゴン、子犬、西部の馬車、かぼちゃ、ワゴン車。\n「荷物を運ぶ車輪つきのもの」が wagon です。\n\nいちばん意外だったのはどれですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "429",
+    "word": "scooter",
+    "video": "media/429_scooter.mp4",
+    "cover": "media/429_scooter.jpg",
+    "caption": "キックボードは、英語で scooter🛴\n\n原付のようなスクーター、キックボード、街のスクーター、配達。\n英語の kickboard は、水泳のビート板のことです。\n\n知らなかった人はコメントに🛴\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "430",
+    "word": "ship",
+    "video": "media/430_ship.mp4",
+    "cover": "media/430_ship.jpg",
+    "caption": "ship と sheep、言い分けられる？🚢\n\n大きな船、客船、帆船、コンテナ船、宇宙船。\n船は短く「シップ」、ひつじは長く「シープ」。\n小さい船は boat です。\n\n声に出して、くらべてみてください🐑\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "431",
+    "word": "trumpet",
+    "video": "media/431_trumpet.mp4",
+    "cover": "media/431_trumpet.jpg",
+    "caption": "ぞうの鳴き声も trumpet🎺\n\n金色のトランペット、演奏する人、天使のラッパ、ラッパの形の花。\nぞうが「パオーン」と鳴くことも trumpet と言います。\n\n知っていた人はコメントに🐘\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "432",
+    "word": "violin",
+    "video": "media/432_violin.mp4",
+    "cover": "media/432_violin.jpg",
+    "caption": "バイオリンは、最後を強く読む🎻\n\nviolin は「ヴァイオリン」の「リン」を強く。\n最初の v は、下くちびるに軽く歯を当てる音です。\n弓は bow と言います。\n\n弾いたことがある人はコメントに🎻\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "433",
+    "word": "テスト79",
+    "video": "media/433_test79.mp4",
+    "cover": "media/433_test79.jpg",
+    "caption": "今日の仕上げはこれ🎓\n\n英単語テスト No.79（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n何問できたか、コメントで教えてください！\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test79"
+  },
+  {
+    "id": "434",
+    "word": "テスト80",
+    "video": "media/434_test80.mp4",
+    "cover": "media/434_test80.jpg",
+    "caption": "1問目から油断しないで👀\n\n英単語テスト No.80（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\nいちばん迷ったのは何問目ですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test80"
+  },
+  {
+    "id": "435",
+    "word": "テスト81",
+    "video": "media/435_test81.mp4",
+    "cover": "media/435_test81.jpg",
+    "caption": "寝る前の1分テスト🌙\n\n英単語テスト No.81（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n全問できた人はコメントに💯\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test81"
+  },
+  {
+    "id": "436",
+    "word": "flute",
+    "video": "media/436_flute.mp4",
+    "cover": "media/436_flute.jpg",
+    "caption": "たて笛は flute じゃない？🎶\n\n銀色のフルート、吹く人、リコーダー、森の笛ふき、へび使いの笛。\n小学校のたて笛は recorder と言います。\n録音機の recorder と同じつづりです。\n\n知らなかった人はコメントに🎶\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "437",
+    "word": "harp",
+    "video": "media/437_harp.mp4",
+    "cover": "media/437_harp.jpg",
+    "caption": "ハープは、いちばん古い楽器のひとつ🎵\n\n金色のハープ、弾く人、小さなたて琴、天使のハープ。\nharp の r は、舌を巻いて「ハーァプ」。\n\n生の音を聞いたことがある人はコメントに🎵\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "438",
+    "word": "microphone",
+    "video": "media/438_microphone.mp4",
+    "cover": "media/438_microphone.jpg",
+    "caption": "「マイク」は、英語で mic🎤\n\n手に持つマイク、昔のマイク、歌う人、インタビュー、カラオケ。\nmicrophone を短くすると mic。読み方は「マイク」のままです。\n\nカラオケの十八番は何ですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "439",
+    "word": "speaker",
+    "video": "media/439_speaker.mp4",
+    "cover": "media/439_speaker.jpg",
+    "caption": "音の出る箱も、話す人も speaker🔊\n\n大きなスピーカー、持ち運べるスピーカー、しゃべるスピーカー、演説する人。\nspeak（話す）＋ er で「話すもの・人」です。\n\n知っていた人はコメントに🔊\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "440",
+    "word": "racket",
+    "video": "media/440_racket.mp4",
+    "cover": "media/440_racket.jpg",
+    "caption": "卓球のラケットは、racket と言わないことも🏓\n\nテニス、バドミントン、卓球、ラケットケース。\nあみのないものは、アメリカでは paddle と言うことが多いです。\n\nやったことがあるのはどれですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "441",
+    "word": "goal",
+    "video": "media/441_goal.mp4",
+    "cover": "media/441_goal.jpg",
+    "caption": "サッカーのゴールも、人生の目標も goal⚽\n\nゴールネット、得点の瞬間、的、目標リスト、山のてっぺん。\nちなみに、マラソンの「ゴール」は finish と言います。\n\n今の目標を1つ、コメントに書いてみてください！\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "442",
+    "word": "ski",
+    "video": "media/442_ski.mp4",
+    "cover": "media/442_ski.jpg",
+    "caption": "スキーをしに行くは go skiing⛷️\n\n2本の板、すべる人、リフト、ジャンプ、板を立てるラック。\n「go to ski」ではなく go skiing と言います。\n\nスキー派？スノボ派？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "443",
+    "word": "helmet",
+    "video": "media/443_helmet.mp4",
+    "cover": "media/443_helmet.jpg",
+    "caption": "よろいのかぶとも、宇宙服の頭も helmet🪖\n\nバイク、工事現場、自転車、騎士、宇宙。\n頭を守るかたいものは、みんな helmet です。\n\nいちばん似合いそうなのはどれですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "444",
+    "word": "swing",
+    "video": "media/444_swing.mp4",
+    "cover": "media/444_swing.jpg",
+    "caption": "ブランコも、バットを振るのも swing⚾\n\n公園のブランコ、木のブランコ、タイヤのブランコ、野球のスイング、ベンチ。\n「行ったり来たりゆれる動き」が swing です。\n\n立ちこぎをした人はコメントに🙋\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "445",
+    "word": "slide",
+    "video": "media/445_slide.mp4",
+    "cover": "media/445_slide.jpg",
+    "caption": "プレゼンの「スライド」と、すべり台は同じ単語🛝\n\n公園のすべり台、水のすべり台、発表のスライド、すべるペンギン。\n「すーっとすべる」のが slide のイメージです。\n\n知っていた人はコメントに🛝\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "446",
+    "word": "dice",
+    "video": "media/446_dice.mp4",
+    "cover": "media/446_dice.jpg",
+    "caption": "サイコロ1個なら dice じゃない？🎲\n\n白いサイコロ、2個のサイコロ、すごろく、色つきのサイコロ。\nもともとは1個が die、2個以上が dice。\n今は1個でも dice と言う人が多いです。\n\n知っていた人はコメントに🎲\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "447",
+    "word": "king",
+    "video": "media/447_king.mp4",
+    "cover": "media/447_king.jpg",
+    "caption": "トランプの K も、チェスの駒も king👑\n\n王様、トランプのキング、チェス、王座、ライオン。\nライオンは the king of the jungle と呼ばれます。\n\n王様になったら、最初に何をしますか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "448",
+    "word": "テスト82",
+    "video": "media/448_test82.mp4",
+    "cover": "media/448_test82.jpg",
+    "caption": "日本語なしで、12問いける？💪\n\n英単語テスト No.82（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n前半と後半、どちらがむずかしかったですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test82"
+  },
+  {
+    "id": "449",
+    "word": "テスト83",
+    "video": "media/449_test83.mp4",
+    "cover": "media/449_test83.jpg",
+    "caption": "見て、思い浮かべて、声に出す🎯\n\n英単語テスト No.83（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\nまちがえた単語をコメントに書いて覚えましょう！\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test83"
+  },
+  {
+    "id": "450",
+    "word": "テスト84",
+    "video": "media/450_test84.mp4",
+    "cover": "media/450_test84.jpg",
+    "caption": "頭の体操、12問どうぞ🤸\n\n英単語テスト No.84（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n明日もう一度やってみたい人は保存しておいてください。\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test84"
   }
 ]
