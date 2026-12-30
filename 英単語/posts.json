@@ -4554,5 +4554,743 @@
     "slug": "test84",
     "posted_at": "2026-12-29T19:12:07+09:00",
     "media_id": "18027232952963494"
+  },
+  {
+    "id": "451",
+    "word": "queen",
+    "video": "media/451_queen.mp4",
+    "cover": "media/451_queen.jpg",
+    "caption": "女王ばちは queen bee🐝\n\n女王さま、トランプの Q、チェスのクイーン、女王ばち、雪の女王。\n王様は king、王子は prince、お姫さまは princess です。\n\nチェスでいちばん強い駒がどれか、知っていますか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "452",
+    "word": "witch",
+    "video": "media/452_witch.mp4",
+    "cover": "media/452_witch.jpg",
+    "caption": "「どっち」の which と、同じ音🧙\n\nほうきの魔女、大なべ、森の家、魔女のねこ。\nwitch（魔女）と which（どちら）は、発音がほぼ同じです。\n男の魔法使いは wizard と言います。\n\n魔法が使えたら、何をしますか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "453",
+    "word": "ghost",
+    "video": "media/453_ghost.mp4",
+    "cover": "media/453_ghost.jpg",
+    "caption": "h は読みません。ghost は「ゴウスト」👻\n\n白いおばけ、おばけ屋敷、ハロウィンの仮装、おどかすおばけ。\nおどかすときは「うらめしや」ではなく Boo! です。\n\nおばけ屋敷、入れますか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "454",
+    "word": "pirate",
+    "video": "media/454_pirate.mp4",
+    "cover": "media/454_pirate.jpg",
+    "caption": "海賊は「パイレート」？「パイレット」？🏴‍☠️\n\n海賊、海賊船、宝箱、宝の地図、肩のオウム。\npirate は「パイレット」に近い音です。\n海賊のまねをするときは Arr! と言います。\n\n宝の地図を見つけたら、行きますか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "455",
+    "word": "clown",
+    "video": "media/455_clown.mp4",
+    "cover": "media/455_clown.jpg",
+    "caption": "ピエロは、英語で clown🤡\n\n「ピエロ」は、もともとフランス語の Pierrot から来た言葉。\n英語でおどけた道化師を言うときは clown です。\ncrown（冠）とは l と r のちがい！\n\n言い分けられた人はコメントに🤡\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "456",
+    "word": "ninja",
+    "video": "media/456_ninja.mp4",
+    "cover": "media/456_ninja.jpg",
+    "caption": "ninja は、世界で通じる日本語🥷\n\n忍者、屋根を走る忍者、手裏剣、けむりの術、かくれる忍者。\n手裏剣は throwing star と言うと伝わりやすいです。\n\n使ってみたい忍術は何ですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "457",
+    "word": "dragon",
+    "video": "media/457_dragon.mp4",
+    "cover": "media/457_dragon.jpg",
+    "caption": "西洋のドラゴンと東洋の龍、どちらも dragon🐉\n\nつばさのあるドラゴン、火をふくドラゴン、空をのぼる龍、たまごのドラゴン。\n見た目はちがっても、英語では同じ単語です。\n\nどちらが好きですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "458",
+    "word": "monster",
+    "video": "media/458_monster.mp4",
+    "cover": "media/458_monster.jpg",
+    "caption": "ベッドの下にいるのは monster👾\n\n一つ目、三つ目、ベッドの下の目、仲よしの2ひき。\nmonster は「マァンスター」に近い音です。\n\n子どものころ、ベッドの下がこわかった人はコメントに👾\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "459",
+    "word": "mermaid",
+    "video": "media/459_mermaid.mp4",
+    "cover": "media/459_mermaid.jpg",
+    "caption": "人魚は「海の娘」🧜‍♀️\n\n岩の上の人魚、泳ぐ人魚、貝の中の人魚、海から出たしっぽ。\nmer は海、maid は娘という意味の古い言葉です。\n男の人魚は merman と言います。\n\n知らなかった人はコメントに🧜‍♀️\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "460",
+    "word": "doctor",
+    "video": "media/460_doctor.mp4",
+    "cover": "media/460_doctor.jpg",
+    "caption": "お医者さんも、博士も doctor🩺\n\n白衣の先生、聴診器、手術の先生、お見舞い、動物のお医者さん。\n名前の前では Dr. と書きます。\n動物のお医者さんは vet と言います。\n\n知っていた人はコメントに🩺\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "461",
+    "word": "chef",
+    "video": "media/461_chef.mp4",
+    "cover": "media/461_chef.jpg",
+    "caption": "「コック」は、英語では通じにくい👨‍🍳\n\n白い帽子の料理人、フライパン、ひげのシェフ、ねこのシェフ。\n料理人は cook、店で腕をふるう料理長は chef。\nch は「シ」と読みます。\n\n得意料理をコメントで教えてください！\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "462",
+    "word": "computer",
+    "video": "media/462_computer.mp4",
+    "cover": "media/462_computer.jpg",
+    "caption": "スマホも、実は computer💻\n\nデスクトップ、ノートパソコン、昔のパソコン、サーバー、スマホ。\n「パソコン」は日本で生まれた略し方。\n英語では computer や PC、ノート型は laptop です。\n\n知らなかった人は保存してください💻\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "463",
+    "word": "テスト85",
+    "video": "media/463_test85.mp4",
+    "cover": "media/463_test85.jpg",
+    "caption": "思い出すほど、忘れにくくなる🌱\n\n英単語テスト No.85（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n何問できたか、コメントで教えてください！\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test85"
+  },
+  {
+    "id": "464",
+    "word": "テスト86",
+    "video": "media/464_test86.mp4",
+    "cover": "media/464_test86.jpg",
+    "caption": "12問、一気にいきます🎬\n\n英単語テスト No.86（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\nいちばん迷ったのは何問目ですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test86"
+  },
+  {
+    "id": "465",
+    "word": "テスト87",
+    "video": "media/465_test87.mp4",
+    "cover": "media/465_test87.jpg",
+    "caption": "声に出して答えてみて🗣️\n\n英単語テスト No.87（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n全問できた人はコメントに💯\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test87"
+  },
+  {
+    "id": "466",
+    "word": "television",
+    "video": "media/466_television.mp4",
+    "cover": "media/466_television.jpg",
+    "caption": "テレビは television。短くすると TV📺\n\n薄型テレビ、昔のテレビ、スポーツ観戦、砂嵐のかわりのカラーバー、ニュース。\n「テレビ」のままでは通じません。会話では TV がいちばん自然です。\n\n今日はテレビを見ましたか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "467",
+    "word": "battery",
+    "video": "media/467_battery.mp4",
+    "cover": "media/467_battery.jpg",
+    "caption": "「充電が切れそう」を英語で言うと？🔋\n\n乾電池、スマホの充電、電気自動車、車のバッテリー。\nMy battery is low. で「充電が少ない」。\ndead なら「切れた」です。\n\n今、何%残っていますか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "468",
+    "word": "plug",
+    "video": "media/468_plug.mp4",
+    "cover": "media/468_plug.jpg",
+    "caption": "「コンセント」は、英語では通じない🔌\n\nさしこむほうが plug。\nかべの差し込み口は outlet や socket と言います。\nおふろの栓も plug です。\n\n旅行の前に保存しておいてください🔌\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "469",
+    "word": "switch",
+    "video": "media/469_switch.mp4",
+    "cover": "media/469_switch.jpg",
+    "caption": "線路の切りかえも switch💡\n\n電気のスイッチ、オンとオフ、赤いボタン、線路の分かれ目。\n「切りかえる」という動きも switch と言います。\n\n気持ちのスイッチは、何で入りますか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "470",
+    "word": "bulb",
+    "video": "media/470_bulb.mp4",
+    "cover": "media/470_bulb.jpg",
+    "caption": "チューリップの球根も bulb🌷\n\n電球、LED、かざりの電球、ひらめき、球根。\n丸くふくらんだ形が bulb のイメージ。\n電球は light bulb とも言います。\n\n知っていた人はコメントに🌷\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "471",
+    "word": "oven",
+    "video": "media/471_oven.mp4",
+    "cover": "media/471_oven.jpg",
+    "caption": "オーブンの最初の音は「オ」じゃない🍞\n\noven は「アヴン」に近い音。\nパン、クッキー、石がま、ローストチキン、トースター。\n電子レンジは microwave で、別の名前です。\n\n声に出して言えた人はコメントに🍞\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "472",
+    "word": "fridge",
+    "video": "media/472_fridge.mp4",
+    "cover": "media/472_fridge.jpg",
+    "caption": "冷蔵庫の英語、長いほうと短いほう🧊\n\n正式には refrigerator。\nふだんの会話では fridge でじゅうぶんです。\n短いほうには d が入るので、つづりに注意！\n\nいま冷蔵庫にあるものを1つ教えてください\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "473",
+    "word": "basket",
+    "video": "media/473_basket.mp4",
+    "cover": "media/473_basket.jpg",
+    "caption": "バスケットボールは「かごと玉」🏀\n\n編んだかご、くだものかご、バスケットゴール、買い物かご、ねこ入り。\n最初は、桃を入れるかごをゴールに使ったと言われています。\n\n知っていた人はコメントに🏀\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "474",
+    "word": "needle",
+    "video": "media/474_needle.mp4",
+    "cover": "media/474_needle.jpg",
+    "caption": "松の葉も needle って知ってた？🌲\n\nぬい針、注射の針、松の葉、メーターの針、編み針。\n細くてとがったものが needle です。\n時計の針は hand と言います。\n\nいちばん意外だったのはどれですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "475",
+    "word": "thread",
+    "video": "media/475_thread.mp4",
+    "cover": "media/475_thread.jpg",
+    "caption": "SNSの「スレッド」も、この thread🧵\n\n糸まき、いろいろな糸、針に通す糸、ミシン、ぬい目。\n話が糸のようにつながるので、会話の列も thread と言います。\n\n知っていた人はコメントに🧵\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "476",
+    "word": "watch",
+    "video": "media/476_watch.mp4",
+    "cover": "media/476_watch.jpg",
+    "caption": "腕時計と「見る」、同じ単語です⌚\n\n腕時計、スマートウォッチ、懐中時計、時間を見る人、じっと見る人。\n置き時計やかべの時計は clock。\n身につけるのが watch です。\n\nちがいを言えた人はコメントに⌚\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "477",
+    "word": "calendar",
+    "video": "media/477_calendar.mp4",
+    "cover": "media/477_calendar.jpg",
+    "caption": "calendar のつづり、最後は er？ar？📅\n\n正解は ar。\nかべのカレンダー、日めくり、クリスマスまでを数えるカレンダー、スマホ。\n発音は最初を強く「キャレンダー」。\n\n書けた人はコメントに📅\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "478",
+    "word": "テスト88",
+    "video": "media/478_test88.mp4",
+    "cover": "media/478_test88.jpg",
+    "caption": "後半で差がつきます🔥\n\n英単語テスト No.88（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n前半と後半、どちらがむずかしかったですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test88"
+  },
+  {
+    "id": "479",
+    "word": "テスト89",
+    "video": "media/479_test89.mp4",
+    "cover": "media/479_test89.jpg",
+    "caption": "答えが出る前に言えるかな？🏃\n\n英単語テスト No.89（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\nまちがえた単語をコメントに書いて覚えましょう！\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test89"
+  },
+  {
+    "id": "480",
+    "word": "テスト90",
+    "video": "media/480_test90.mp4",
+    "cover": "media/480_test90.jpg",
+    "caption": "この1本で、覚えた単語をチェック✅\n\n英単語テスト No.90（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n明日もう一度やってみたい人は保存しておいてください。\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test90"
+  },
+  {
+    "id": "481",
+    "word": "steak",
+    "video": "media/481_steak.mp4",
+    "cover": "media/481_steak.jpg",
+    "caption": "steak を「スティーク」と読んでいませんか？🥩\n\nea なのに、発音は「ステイク」。\n焼いた肉、生の肉、網焼き、ナイフとフォーク。\n同じ ea の break も「ブレイク」です。\n\n読めた人はコメントに🥩\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "482",
+    "word": "bacon",
+    "video": "media/482_bacon.mp4",
+    "cover": "media/482_bacon.jpg",
+    "caption": "ベーコンの発音は「ベイクン」🥓\n\nカリカリの薄切り、フライパン、目玉焼きといっしょ、かたまり、ハンバーガー。\nのばさずに「ベイ」と言うのがコツです。\n\n朝ごはんは卵派？ベーコン派？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "483",
+    "word": "ham",
+    "video": "media/483_ham.mp4",
+    "cover": "media/483_ham.jpg",
+    "caption": "ハンバーガーの ham は、ハムじゃない🍔\n\nhamburger の名前は、ドイツの町ハンブルクから来たと言われています。\n骨つき、うす切り、サンド、オムレツの具。\n\n知っていた人はコメントに🍔\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "484",
+    "word": "sausage",
+    "video": "media/484_sausage.mp4",
+    "cover": "media/484_sausage.jpg",
+    "caption": "sausage を「ソーセージ」と言うと通じにくい🌭\n\n英語では「ソーシジ」に近い音。\n最後の age は「エージ」と読みません。\nホットドッグ、つながったもの、たこの形も。\n\n3回言ってみてください🌭\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "485",
+    "word": "sandwich",
+    "video": "media/485_sandwich.mp4",
+    "cover": "media/485_sandwich.jpg",
+    "caption": "サンドイッチは、人の名前から🥪\n\nイギリスのサンドイッチ伯爵が由来と言われています。\n三角、ぶあつい重ね、長いパン、たまご。\nつづりは sand ＋ wich です。\n\n好きな具を1つ教えてください\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "486",
+    "word": "noodle",
+    "video": "media/486_noodle.mp4",
+    "cover": "media/486_noodle.jpg",
+    "caption": "ラーメンもパスタも、まとめて noodle🍜\n\n1本なら noodle、ふつうは noodles と s をつけます。\nラーメン、スパゲッティ、流しそうめん、カップめん。\n\nいちばん好きなめんは何ですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "487",
+    "word": "waffle",
+    "video": "media/487_waffle.mp4",
+    "cover": "media/487_waffle.jpg",
+    "caption": "waffle には「食べもの」以外の意味も🧇\n\n動詞だと「はっきりしない態度をとる」という意味に。\n丸いワッフル、いちごのせ、花の形、焼く道具、アイスのコーン。\n\n何をのせて食べたいですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "488",
+    "word": "jelly",
+    "video": "media/488_jelly.mp4",
+    "cover": "media/488_jelly.jpg",
+    "caption": "アメリカで jelly と言うと、ジャムのこと🍇\n\nぷるぷるのゼリーは、アメリカでは Jell-O と呼ぶ人が多いです。\nイギリスでは、ゼリーも jelly。\nくらげは jellyfish！\n\n知らなかった人は保存を🍇\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "489",
+    "word": "yogurt",
+    "video": "media/489_yogurt.mp4",
+    "cover": "media/489_yogurt.jpg",
+    "caption": "yogurt の発音は「ヨウガート」🥛\n\n日本語の「ヨーグルト」とは、後ろの音がちがいます。\nカップ、くだもの入り、パフェ、のむヨーグルト。\n\n声に出して言えた人はコメントに🥛\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "490",
+    "word": "cereal",
+    "video": "media/490_cereal.mp4",
+    "cover": "media/490_cereal.jpg",
+    "caption": "cereal と serial、音は同じで意味は別🥣\n\ncereal は朝ごはんのシリアル。serial は「連続の」。\nもともと cereal は、麦や米などの穀物のことです。\n\n牛乳は先？あと？コメントで教えて\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "491",
+    "word": "lighthouse",
+    "video": "media/491_lighthouse.mp4",
+    "cover": "media/491_lighthouse.jpg",
+    "caption": "light ＋ house ＝ 光の家？🌊\n\n答えは「灯台」。\n夜の海を照らし、船に場所を知らせる建物です。\nがけの上、波の中、絵はがきにも。\n\n知っている単語2つで、新しい単語が1つ増えました🌊\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "492",
+    "word": "windmill",
+    "video": "media/492_windmill.mp4",
+    "cover": "media/492_windmill.jpg",
+    "caption": "wind は「風」。では mill は？🌬️\n\nmill は、粉をひく場所や道具のこと。\nだから windmill は「風車」。\n昔は風の力で麦を粉にしていました。\n\n覚えた人はコメントに🌬️\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "493",
+    "word": "テスト91",
+    "video": "media/493_test91.mp4",
+    "cover": "media/493_test91.jpg",
+    "caption": "絵が変わっても答えられる？🔀\n\n英単語テスト No.91（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n何問できたか、コメントで教えてください！\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test91"
+  },
+  {
+    "id": "494",
+    "word": "テスト92",
+    "video": "media/494_test92.mp4",
+    "cover": "media/494_test92.jpg",
+    "caption": "短いけど、しっかり復習📚\n\n英単語テスト No.92（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\nいちばん迷ったのは何問目ですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test92"
+  },
+  {
+    "id": "495",
+    "word": "テスト93",
+    "video": "media/495_test93.mp4",
+    "cover": "media/495_test93.jpg",
+    "caption": "朝いちばんの脳トレに🌅\n\n英単語テスト No.93（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n全問できた人はコメントに💯\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test93"
+  },
+  {
+    "id": "496",
+    "word": "fountain",
+    "video": "media/496_fountain.mp4",
+    "cover": "media/496_fountain.jpg",
+    "caption": "駅や公園の「水のみ場」も fountain⛲\n\n噴水のほかに、水のみ場は drinking fountain と言います。\n色つきの噴水ショー、地面からふき出すお湯も。\n最後は「テイン」ではなく「トゥン」。\n\n発音できた人はコメントに⛲\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "497",
+    "word": "statue",
+    "video": "media/497_statue.mp4",
+    "cover": "media/497_statue.jpg",
+    "caption": "自由の女神は英語で何と言う？🗽\n\nthe Statue of Liberty。直訳は「自由の像」です。\n人の像、犬の像、石の像、胸から上の像。\n発音は「スタチュー」に近い音。\n\n答えられた人はコメントに🗽\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "498",
+    "word": "temple",
+    "video": "media/498_temple.mp4",
+    "cover": "media/498_temple.jpg",
+    "caption": "お寺は temple。では神社は？⛩️\n\n神社は shrine と言います。\n日本のお寺、ギリシャの神殿、金色の寺院。どれも temple。\n海外の人を案内するときに便利です。\n\n旅行の前に保存しておいてください\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "499",
+    "word": "hospital",
+    "video": "media/499_hospital.mp4",
+    "cover": "media/499_hospital.jpg",
+    "caption": "「病院に行く」で hospital を使うと驚かれる？🏥\n\nhospital は、入院や手術もする大きな病院。\nかぜでみてもらうなら go to the doctor が自然です。\n\n使い分けを保存しておいてください🏥\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "500",
+    "word": "school",
+    "video": "media/500_school.mp4",
+    "cover": "media/500_school.jpg",
+    "caption": "魚の群れも school って知ってた？🐟\n\na school of fish で「魚の群れ」。\n学校、教室、かばん、スクールバス。\n「学校に行く」は go to school で、the はつけません。\n\n知らなかった人はコメントに🐟\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "501",
+    "word": "library",
+    "video": "media/501_library.mp4",
+    "cover": "media/501_library.jpg",
+    "caption": "library、r を1つ忘れていませんか？📚\n\nつづりは lib ＋ rary。r が2回出てきます。\n本だな、図書館の建物、貸し出しカード、静かに！\n本屋は bookstore です。\n\n最近読んだ本を教えてください\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "502",
+    "word": "diamond",
+    "video": "media/502_diamond.mp4",
+    "cover": "media/502_diamond.jpg",
+    "caption": "野球場も diamond と呼ぶのはなぜ？💎\n\n上から見ると、ひし形だから。\n宝石、指輪、トランプ、野球場、鉱山。\n「ひし形」という意味もあります。\n\n知っていた人はコメントに💎\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "503",
+    "word": "otter",
+    "video": "media/503_otter.mp4",
+    "cover": "media/503_otter.jpg",
+    "caption": "ラッコもカワウソも、otter の仲間🦦\n\nカワウソは otter、ラッコは sea otter。\n「海のカワウソ」と覚えると簡単です。\n貝を割る姿、手をつなぐ姿も。\n\nどっちが好き？コメントで教えて\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "504",
+    "word": "raccoon",
+    "video": "media/504_raccoon.mp4",
+    "cover": "media/504_raccoon.jpg",
+    "caption": "タヌキとまちがえやすい、この動物🦝\n\nraccoon は「アライグマ」。\n見分けるコツは、しましまのしっぽ。\nタヌキは raccoon dog と言います。\n\n見分けられる人はコメントに🦝\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "505",
+    "word": "mole",
+    "video": "media/505_mole.mp4",
+    "cover": "media/505_mole.jpg",
+    "caption": "モグラとほくろ、英語では同じ単語👃\n\nどちらも mole。\nトンネルの中のモグラと、顔のほくろ。\nモグラたたきは whack-a-mole と言います。\n\n知らなかった人は保存を！\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "506",
+    "word": "bug",
+    "video": "media/506_bug.mp4",
+    "cover": "media/506_bug.jpg",
+    "caption": "ゲームの「バグ」は、もともと虫🐞\n\nbug は小さな虫のこと。\n機械やプログラムの不具合も bug と言います。\nだから、直すことは debug。\n\n意味がつながった人はコメントに🐞\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "507",
+    "word": "ladle",
+    "video": "media/507_ladle.mp4",
+    "cover": "media/507_ladle.jpg",
+    "caption": "台所にあるのに、英語で言えないもの🍲\n\n「おたま」は ladle。発音は「レイドル」。\nスープをすくう、みそ汁をよそう、つるす。\nフライ返しは spatula です。\n\n言えた人はコメントに🍲\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "508",
+    "word": "テスト94",
+    "video": "media/508_test94.mp4",
+    "cover": "media/508_test94.jpg",
+    "caption": "この12単語、どこまで覚えてる？🧠\n\n英単語テスト No.94（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n前半と後半、どちらがむずかしかったですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test94"
+  },
+  {
+    "id": "509",
+    "word": "テスト95",
+    "video": "media/509_test95.mp4",
+    "cover": "media/509_test95.jpg",
+    "caption": "満点をねらってみよう💯\n\n英単語テスト No.95（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\nまちがえた単語をコメントに書いて覚えましょう！\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test95"
+  },
+  {
+    "id": "510",
+    "word": "テスト96",
+    "video": "media/510_test96.mp4",
+    "cover": "media/510_test96.jpg",
+    "caption": "さっき見た絵を思い出して🎨\n\n英単語テスト No.96（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n明日もう一度やってみたい人は保存しておいてください。\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test96"
+  },
+  {
+    "id": "511",
+    "word": "garden",
+    "video": "media/511_garden.mp4",
+    "cover": "media/511_garden.jpg",
+    "caption": "garden と yard、どっちも「庭」？🌷\n\nアメリカでは、花や野菜を育てる場所が garden。\n家のまわりの庭ぜんぶは yard と言います。\n日本庭園は Japanese garden。\n\nちがいを知っていた人はコメントに🌷\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "512",
+    "word": "kitchen",
+    "video": "media/512_kitchen.mp4",
+    "cover": "media/512_kitchen.jpg",
+    "caption": "kitchen と chicken、聞き分けられますか？🐔\n\n「キチン」と「チキン」。音の順番が逆なだけ。\nネイティブの子どもも言いまちがえます。\n台所、調理道具、流し台、テーブル。\n\n3回ずつ言ってみてください🐔\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "513",
+    "word": "zoo",
+    "video": "media/513_zoo.mp4",
+    "cover": "media/513_zoo.jpg",
+    "caption": "動物園は「ズー」。実は長い名前の省略形🦁\n\nもとは zoological garden（動物学の庭）。\n短くした zoo が、そのまま単語になりました。\n最初の音は、のどをふるわせる z です。\n\n好きな動物を1つ教えてください🦁\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "514",
+    "word": "airport",
+    "video": "media/514_airport.mp4",
+    "cover": "media/514_airport.jpg",
+    "caption": "air ＋ port ＝ 空の港✈️\n\nport は「港」。だから airport は「空港」。\n日本語と、作り方がまったく同じです。\nかばん、出発の案内板、飛行機のマークも。\n\n次に行きたい国はどこですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "515",
+    "word": "station",
+    "video": "media/515_station.mp4",
+    "cover": "media/515_station.jpg",
+    "caption": "ガソリンスタンドは、英語では通じない⛽\n\n正しくは gas station。\n電車の駅は train station、警察署は police station。\n「人や車が立ち寄る場所」が station です。\n\n知らなかった人は保存を⛽\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "516",
+    "word": "church",
+    "video": "media/516_church.mp4",
+    "cover": "media/516_church.jpg",
+    "caption": "church、ch を2回言えますか？⛪\n\n「チャーチ」ではなく、口を大きく開けない「チョーチ」に近い音。\n建物、結婚式、色ガラスの窓、かね。\ngo to church は「礼拝に行く」。\n\n言えた人はコメントに⛪\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "517",
+    "word": "museum",
+    "video": "media/517_museum.mp4",
+    "cover": "media/517_museum.jpg",
+    "caption": "museum の強く読むところ、わかりますか？🖼️\n\n正解は「ズィー」。ミューズィーアム。\n美術館も博物館も、どちらも museum です。\n絵だけの美術館は art museum。\n\n最近行った人はコメントに🖼️\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "518",
+    "word": "market",
+    "video": "media/518_market.mp4",
+    "cover": "media/518_market.jpg",
+    "caption": "スーパーは super だけでは通じない🛒\n\n正しくは supermarket。\n市場、魚屋さん、はかり、水の上の市場、買い物ぶくろ。\nmarket は「売り買いする場所」です。\n\n今日買うものを1つ教えてください\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "519",
+    "word": "stadium",
+    "video": "media/519_stadium.mp4",
+    "cover": "media/519_stadium.jpg",
+    "caption": "「スタジアム」は、英語では「ステイディアム」🏟️\n\n最初は「スタ」ではなく「ステイ」。\nサッカー場、陸上トラック、応援席、得点板。\n野球場は ballpark とも言います。\n\nどこの試合を見に行きたいですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "520",
+    "word": "theater",
+    "video": "media/520_theater.mp4",
+    "cover": "media/520_theater.jpg",
+    "caption": "theater と theatre、どっちが正しい？🎭\n\n答えは、どちらも正解。\nアメリカは -er、イギリスは -re と書きます。\n舞台も映画館も theater。\nth は舌を軽くかむ音です。\n\n知っていた人はコメントに🎭\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "521",
+    "word": "hotel",
+    "video": "media/521_hotel.mp4",
+    "cover": "media/521_hotel.jpg",
+    "caption": "hotel を「ホ」から強く読むと通じにくい🏨\n\n英語では後ろを強く「ホウテル」。\n建物、部屋、かぎ、受付のベル。\n予約は I have a reservation. でOKです。\n\n旅行の前に保存しておいてください🏨\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "522",
+    "word": "pyramid",
+    "video": "media/522_pyramid.mp4",
+    "cover": "media/522_pyramid.jpg",
+    "caption": "ピラミッド、強く読むのは最初です🐫\n\n英語では「ピ」を強く。「ラ」は弱く短く。\nエジプト、食事のバランス図、コップの積み重ね。\nこの形のものは、何でも pyramid！\n\n言えた人はコメントに🐫\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "523",
+    "word": "テスト97",
+    "video": "media/523_test97.mp4",
+    "cover": "media/523_test97.jpg",
+    "caption": "前より早く答えられる？🚀\n\n英単語テスト No.97（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n何問できたか、コメントで教えてください！\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test97"
+  },
+  {
+    "id": "524",
+    "word": "テスト98",
+    "video": "media/524_test98.mp4",
+    "cover": "media/524_test98.jpg",
+    "caption": "移動中にできる12問🚃\n\n英単語テスト No.98（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\nいちばん迷ったのは何問目ですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test98"
+  },
+  {
+    "id": "525",
+    "word": "テスト99",
+    "video": "media/525_test99.mp4",
+    "cover": "media/525_test99.jpg",
+    "caption": "目で見て、英語でつかむ✋\n\n英単語テスト No.99（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n全問できた人はコメントに💯\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test99"
+  },
+  {
+    "id": "526",
+    "word": "igloo",
+    "video": "media/526_igloo.mp4",
+    "cover": "media/526_igloo.jpg",
+    "caption": "氷の家なのに、中はあたたかい。なぜ？🧊\n\n雪が空気をふくんで、外の寒さをさえぎるから。\nigloo は「イグルー」。北極圏の言葉で「家」を意味する語が由来です。\n\n泊まってみたい人はコメントに🧊\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "527",
+    "word": "barn",
+    "video": "media/527_barn.mp4",
+    "cover": "media/527_barn.jpg",
+    "caption": "burn と barn、口の開け方がちがいます🐮\n\nbarn（納屋）は、口を大きく開けて「バーン」。\nburn（燃える）は、口をあまり開けません。\n赤い建物、牛、わらの山。\n\n言い分けられた人はコメントに🐮\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "528",
+    "word": "harbor",
+    "video": "media/528_harbor.mp4",
+    "cover": "media/528_harbor.jpg",
+    "caption": "「港」は port と harbor、どうちがう？⚓\n\nharbor は、波から船を守る入り江。\nport は、荷物や人が乗りおりする場所。\n船、クレーン、いかり、港町。\n\nちがいを知っていた人はコメントに⚓\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "529",
+    "word": "street",
+    "video": "media/529_street.mp4",
+    "cover": "media/529_street.jpg",
+    "caption": "street と road、どう使い分ける？🚗\n\nstreet は、両側に建物がある街の通り。\nroad は、場所と場所をつなぐ道。\n住所では St. と短く書きます。\n\n知らなかった人は保存を🚗\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "530",
+    "word": "corner",
+    "video": "media/530_corner.mp4",
+    "cover": "media/530_corner.jpg",
+    "caption": "部屋の「すみ」も、道の「かど」も corner📦\n\n箱のすみ、曲がりかど、四角の角、ページの角、サッカーのコーナー。\naround the corner で「すぐそこ」。\n\n意外だった使い方はどれですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "531",
+    "word": "elevator",
+    "video": "media/531_elevator.mp4",
+    "cover": "media/531_elevator.jpg",
+    "caption": "イギリスで elevator は使わない？🛗\n\nイギリスでは lift と言います。\nアメリカは elevator。強く読むのは最初の「エ」。\nエスカレーターは escalator です。\n\n旅行の前に保存しておいてください\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "532",
+    "word": "circle",
+    "video": "media/532_circle.mp4",
+    "cover": "media/532_circle.jpg",
+    "caption": "サークル活動は circle と言わない⭕\n\n英語では club が自然です。\ncircle は「丸」や「輪」のこと。\nタイヤ、ピザ、時計、輪になった人、的。\n\nまわりの丸いものを1つ教えてください⭕\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "533",
+    "word": "triangle",
+    "video": "media/533_triangle.mp4",
+    "cover": "media/533_triangle.jpg",
+    "caption": "tri ＋ angle ＝ 3つの角🔺\n\nだから triangle は「三角形」。\ntricycle（三輪車）の tri も「3」です。\n楽器、注意の標識、ピザ、テントも三角。\n\n意味がつながった人はコメントに🔺\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "534",
+    "word": "cube",
+    "video": "media/534_cube.mp4",
+    "cover": "media/534_cube.jpg",
+    "caption": "ice cube って何のこと？🧊\n\n答えは「四角い氷」。\ncube は、6つの面が同じ正方形の「立方体」。\nパズル、さいころ、積み木も cube です。\n\n答えられた人はコメントに🧊\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "535",
+    "word": "cross",
+    "video": "media/535_cross.mp4",
+    "cover": "media/535_cross.jpg",
+    "caption": "cross の意味は「十字」だけじゃない✖️\n\n「渡る」「交わる」も cross。\n道を渡るのは cross the street。\n単語が交わるから crossword（クロスワード）です。\n\n知っていた人はコメントに✖️\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "536",
+    "word": "number",
+    "video": "media/536_number.mp4",
+    "cover": "media/536_number.jpg",
+    "caption": "No.1 の「No.」、なぜ o がつくの？🔢\n\nラテン語の numero を短くしたから。\n英語の number には o が入っていません。\n電卓、背番号、家の番号。\n\n好きな数字を教えてください🔢\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "537",
+    "word": "dot",
+    "video": "media/537_dot.mp4",
+    "cover": "media/537_dot.jpg",
+    "caption": "「.com」の点は、英語でどう読む？⚫\n\n正解は dot（ダット）。だから「ダット・カム」。\n文の終わりの点は period と言います。\n水玉もようは polka dots。\n\n知らなかった人は保存を⚫\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft"
+  },
+  {
+    "id": "538",
+    "word": "テスト100",
+    "video": "media/538_test100.mp4",
+    "cover": "media/538_test100.jpg",
+    "caption": "単語から絵が見えたら本物🖼️\n\n英単語テスト No.100（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n前半と後半、どちらがむずかしかったですか？\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test100"
+  },
+  {
+    "id": "539",
+    "word": "テスト101",
+    "video": "media/539_test101.mp4",
+    "cover": "media/539_test101.jpg",
+    "caption": "絵を見て0.5秒で言えたら最高⚡\n\n英単語テスト No.101（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\nまちがえた単語をコメントに書いて覚えましょう！\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test101"
+  },
+  {
+    "id": "540",
+    "word": "テスト102",
+    "video": "media/540_test102.mp4",
+    "cover": "media/540_test102.jpg",
+    "caption": "覚えたつもり、になっていない？🤔\n\n英単語テスト No.102（全12問）\n前半6問：絵を見て、英語で答える\n後半6問：単語を見て、絵を思い浮かべる\n\n考える時間は3秒。日本語に訳さず、絵と英語を直接つなげてみてください。\n\n明日もう一度やってみたい人は保存しておいてください。\n\n#英語学習 #英単語 #英語初心者 #英語の勉強 #やり直し英語",
+    "status": "draft",
+    "slug": "test102"
   }
 ]
